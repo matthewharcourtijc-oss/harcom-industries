@@ -5,7 +5,7 @@ on:
     - cron: '47 5 * * *'
   workflow_dispatch:
   push:
-    branches: ['automation/**']
+    branches: ['main', 'automation/**']\n  pull_request:\n    branches: ['main']
 
 permissions:
   contents: read
