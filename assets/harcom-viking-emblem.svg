@@ -1,33 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="760" viewBox="0 0 800 760" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
 <title id="title">HARCOM Industries Viking emblem</title>
-<desc id="desc">A horned gunmetal Viking helmet, glowing orange eyes and a flame-like orange beard, framed by Norse knotwork.</desc>
+<desc id="desc">A symmetrical steel Viking helmet with swept-back horns, glowing orange eyes and a flame-orange beard.</desc>
 <defs>
-  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f3f4"/><stop offset=".22" stop-color="#687782"/><stop offset=".55" stop-color="#202a32"/><stop offset="1" stop-color="#87939a"/></linearGradient>
-  <linearGradient id="beard" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ffd08a"/><stop offset=".28" stop-color="#ff8a25"/><stop offset="1" stop-color="#c94408"/></linearGradient>
-  <linearGradient id="horn" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0cf"/><stop offset=".5" stop-color="#9da8ad"/><stop offset="1" stop-color="#313d45"/></linearGradient>
-  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef2f4"/><stop offset=".24" stop-color="#82909a"/><stop offset=".58" stop-color="#29343d"/><stop offset="1" stop-color="#aeb8bd"/></linearGradient>
+  <linearGradient id="darkSteel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#46545e"/><stop offset="1" stop-color="#111920"/></linearGradient>
+  <linearGradient id="beard" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ffe0a5"/><stop offset=".24" stop-color="#ff9a32"/><stop offset=".7" stop-color="#f05b12"/><stop offset="1" stop-color="#a92f08"/></linearGradient>
+  <linearGradient id="horn" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0d4"/><stop offset=".45" stop-color="#aeb9be"/><stop offset="1" stop-color="#46545e"/></linearGradient>
+  <filter id="eyeGlow" x="-80%" y="-100%" width="260%" height="300%"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M258 246C154 230 95 167 90 82c48 58 91 67 148 64" stroke="#ff7518" stroke-width="9"/>
-  <path d="M542 246c104-16 163-79 168-164-48 58-91 67-148 64" stroke="#ff7518" stroke-width="9"/>
-  <path d="M258 246C154 230 95 167 90 82c48 58 91 67 148 64" stroke="url(#horn)" stroke-width="23"/>
-  <path d="M542 246c104-16 163-79 168-164-48 58-91 67-148 64" stroke="url(#horn)" stroke-width="23"/>
-  <path d="M170 330c-30 50-37 116-10 177M630 330c30 50 37 116 10 177" stroke="#87939a" stroke-width="9"/>
-  <path d="M185 343c-19 38-23 84-7 119M615 343c19 38 23 84 7 119" stroke="#ff7518" stroke-width="5"/>
-</g>
-<path d="M246 290Q252 155 400 116Q548 155 554 290L527 383H273Z" fill="url(#steel)" stroke="#080d11" stroke-width="18"/>
-<path d="M400 120V378M262 270l138-91 138 91" fill="none" stroke="#ff7518" stroke-width="9"/>
-<path d="M400 165l66 72-66 75-66-75Z" fill="#10171d" stroke="#ff7518" stroke-width="8"/>
-<path d="M400 192l35 45-35 43-35-43Z" fill="none" stroke="#cbd3d8" stroke-width="6"/>
-<path d="M248 292Q400 248 552 292L532 418Q400 470 268 418Z" fill="#111820" stroke="#080d11" stroke-width="18"/>
-<path d="M275 328Q335 300 380 333L350 358Q310 345 275 365Z" fill="#ff7518" filter="url(#glow)"/>
-<path d="M525 328Q465 300 420 333L450 358Q490 345 525 365Z" fill="#ff7518" filter="url(#glow)"/>
-<path d="M275 328Q335 300 380 333M525 328Q465 300 420 333" fill="none" stroke="#f5f1e8" stroke-width="7"/>
-<path d="M312 407Q400 445 488 407Q476 496 400 519Q324 496 312 407Z" fill="#1a2025" stroke="#090d10" stroke-width="12"/>
-<path d="M258 404Q224 465 258 543Q283 585 309 611Q299 554 331 527Q337 590 374 639Q391 662 400 680Q409 662 426 639Q463 590 469 527Q501 554 491 611Q517 585 542 543Q576 465 542 404Q513 457 479 462Q454 482 445 520Q424 493 400 486Q376 493 355 520Q346 482 321 462Q287 457 258 404Z" fill="url(#beard)" stroke="#111820" stroke-width="15"/>
-<path d="M400 490Q378 550 399 622Q419 551 400 490ZM319 483Q301 529 327 568M481 483Q499 529 473 568M278 450Q269 500 294 534M522 450Q531 500 506 534" fill="none" stroke="#ffca83" stroke-width="8" opacity=".85"/>
-<path d="M355 442Q400 463 445 442" fill="none" stroke="#111820" stroke-width="10"/>
-<path d="M195 610Q130 650 112 690M605 610Q670 650 688 690" fill="none" stroke="#87939a" stroke-width="8"/>
-<path d="M188 622q-30 28 0 49q30 21 0 45M612 622q30 28 0 49q-30 21 0 45" fill="none" stroke="#ff7518" stroke-width="7"/>
+<!-- Swept-back horns: separate filled shapes keep the silhouette crisp at small sizes. -->
+<path d="M286 250C222 227 171 185 143 112C198 151 239 148 286 157C250 112 225 70 220 34C285 88 327 151 337 222Z" fill="url(#horn)" stroke="#0a1116" stroke-width="19" stroke-linejoin="round"/>
+<path d="M514 250C578 227 629 185 657 112C602 151 561 148 514 157C550 112 575 70 580 34C515 88 473 151 463 222Z" fill="url(#horn)" stroke="#0a1116" stroke-width="19" stroke-linejoin="round"/>
+<path d="M167 126C205 165 240 181 281 190M633 126C595 165 560 181 519 190" fill="none" stroke="#ff8a2a" stroke-width="9" stroke-linecap="round"/>
+<!-- Helmet crown and cheek plates. -->
+<path d="M246 309C238 190 302 112 400 98C498 112 562 190 554 309L526 391H274Z" fill="url(#steel)" stroke="#080e13" stroke-width="20" stroke-linejoin="round"/>
+<path d="M400 111V385" stroke="#ff7518" stroke-width="10"/>
+<path d="M400 155L468 235L400 311L332 235Z" fill="#111920" stroke="#ff8a2a" stroke-width="9" stroke-linejoin="round"/>
+<path d="M400 183L444 235L400 286L356 235Z" fill="none" stroke="#dce3e6" stroke-width="7"/>
+<path d="M254 294Q400 248 546 294L532 405Q400 457 268 405Z" fill="url(#darkSteel)" stroke="#080e13" stroke-width="18" stroke-linejoin="round"/>
+<path d="M267 304Q400 270 533 304" fill="none" stroke="#b6c0c5" stroke-width="7" opacity=".8"/>
+<!-- Eye slits and nose guard. -->
+<path d="M278 337Q334 307 382 337L350 363Q312 350 278 372Z" fill="#ff7518" filter="url(#eyeGlow)"/>
+<path d="M522 337Q466 307 418 337L450 363Q488 350 522 372Z" fill="#ff7518" filter="url(#eyeGlow)"/>
+<path d="M278 337Q334 307 382 337M522 337Q466 307 418 337" fill="none" stroke="#fff0d9" stroke-width="7" stroke-linecap="round"/>
+<path d="M400 326L373 407L400 430L427 407Z" fill="#202a32" stroke="#aeb9be" stroke-width="7" stroke-linejoin="round"/>
+<!-- Beard silhouette and flame channels. -->
+<path d="M260 407C231 456 245 514 279 558C293 577 310 594 329 608C316 562 332 535 354 515C355 570 374 623 400 681C426 623 445 570 446 515C468 535 484 562 471 608C490 594 507 577 521 558C555 514 569 456 540 407C515 455 487 472 460 476C440 486 421 503 400 526C379 503 360 486 340 476C313 472 285 455 260 407Z" fill="url(#beard)" stroke="#0b1218" stroke-width="17" stroke-linejoin="round"/>
+<path d="M400 500C382 552 391 609 400 646C409 609 418 552 400 500ZM326 490C309 528 316 557 334 579M474 490C491 528 484 557 466 579M278 453C270 493 282 523 302 546M522 453C530 493 518 523 498 546" fill="none" stroke="#ffd18c" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<path d="M350 443Q400 465 450 443" fill="none" stroke="#080e13" stroke-width="11" stroke-linecap="round"/>
+<!-- Restrained lower knotwork accents. -->
+<path d="M205 624Q151 654 128 696M595 624Q649 654 672 696" fill="none" stroke="#87949c" stroke-width="8" stroke-linecap="round"/>
+<path d="M195 626Q164 653 192 674Q220 695 190 718M605 626Q636 653 608 674Q580 695 610 718" fill="none" stroke="#ff7518" stroke-width="7" stroke-linecap="round"/>
 </svg>
