@@ -8,6 +8,7 @@ Official public website and portfolio for HARCOM Industries.
 
 | Project | Status | Public description |
 |---|---|---|
+| UPLINK: EVOLUTION | Active development — prototype work | An original, fictional cyber-operations strategy simulation built with Godot 4. The project explores persistent systems, simulated corporations and factions, dynamic contracts and consequential player choices. Desktop runtime validation and Android device acceptance remain pending; it is not presented as a finished or publicly released game. |
 | Rook's Field Companion | Live — consumer release v0.9.9 | Offline-first field companion with tasks, notes, mission log, UK countryside reference material and local backups. Browser storage is local, not encrypted. Later repository changes cover install and browser hand-off compatibility; they do not change the public consumer release label. |
 | HARCOM Vault | Development source v0.7.4 | Private native Android offline encrypted storage with Android Keystore integration and recovery archives. Fresh CI, physical Samsung validation, signed release assembly and independent security review remain outstanding. No security certification is claimed. |
 | Paradox Vault | Source recovery required | Separate vault programme. The original source archive has not been imported; the repository is not buildable and no installable application exists. |
