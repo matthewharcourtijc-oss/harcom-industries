@@ -29,7 +29,8 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:112px;scrollbar-gutter:stable}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}\n::selection{background:var(--orange);color:#101418}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--orange);color:#101418}
 a{color:var(--ice);text-underline-offset:4px}
 a:hover{color:#fff}
 a:focus-visible{outline:3px solid var(--orange-bright);outline-offset:4px;border-radius:3px}
@@ -42,7 +43,8 @@ img{max-width:100%;height:auto}
 .brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;font-weight:950;letter-spacing:.075em;font-size:1.02rem}
 .brand-mark{width:34px;height:34px;object-fit:contain}
 .brand span{color:var(--orange)}
-nav{display:flex;align-items:center;gap:25px}\nnav a[aria-current="page"]{color:var(--orange-bright)}
+nav{display:flex;align-items:center;gap:25px}
+nav a[aria-current="page"]{color:var(--orange-bright)}
 nav a{min-height:44px;display:inline-flex;align-items:center;color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:650}
 nav a:hover{color:var(--orange-bright)}
 .hero{position:relative;overflow:hidden;padding:clamp(58px,8vw,108px) 0 82px;background:radial-gradient(ellipse at 78% 36%,#273b48 0,transparent 42%),linear-gradient(115deg,#0b1116 0%,#0a1015 58%,#111b22 100%)}
@@ -90,7 +92,10 @@ h2{margin:10px 0 0;font-size:clamp(2rem,4.6vw,3.35rem);line-height:1.02;letter-s
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .number{color:#657681;font-size:.75rem;font-weight:850;letter-spacing:.12em}
 .tag{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:5px 8px;border:1px solid #52616a;border-radius:3px;color:var(--ice);font-size:.66rem;line-height:1.35;letter-spacing:.075em;font-weight:900;text-transform:uppercase}
-.tag:before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:currentColor}\n.status-key{display:flex;flex-wrap:wrap;gap:9px 18px;align-items:center;margin-top:24px;padding:16px 18px;border:1px solid var(--line);border-radius:5px;background:#0d141a}\n.status-key strong{color:var(--ink);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}\n.status-key>span{color:var(--muted);font-size:.78rem}
+.tag:before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:currentColor}
+.status-key{display:flex;flex-wrap:wrap;gap:9px 18px;align-items:center;margin-top:24px;padding:16px 18px;border:1px solid var(--line);border-radius:5px;background:#0d141a}
+.status-key strong{color:var(--ink);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.status-key>span{color:var(--muted);font-size:.78rem}
 .tag.live{color:var(--green);border-color:#477c60}
 .tag.build{color:var(--orange-bright);border-color:#99501e}
 .tag.private{color:var(--ice);border-color:#597b8c}
@@ -115,7 +120,9 @@ h2{margin:10px 0 0;font-size:clamp(2rem,4.6vw,3.35rem);line-height:1.02;letter-s
 .contact-band p{margin:7px 0 0;color:var(--muted)}
 footer{padding:26px 0;background:#070b0e;border-top:1px solid #27343d;color:var(--muted);font-size:.82rem}
 .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.foot strong{color:var(--ink);letter-spacing:.06em}\n.foot a{color:var(--muted)}\n.foot a:hover{color:var(--orange-bright)}
+.foot strong{color:var(--ink);letter-spacing:.06em}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--orange-bright)}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr .72fr;gap:22px}.hero-art{min-height:300px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{min-height:250px}.signal-item{padding-inline:14px}}
 @media(max-width:650px){html{scroll-padding-top:118px}.wrap{width:min(var(--max),calc(100% - 32px))}.bar{min-height:0;gap:4px 12px;flex-wrap:wrap;padding-block:10px}.brand{font-size:.9rem}.brand-mark{width:30px;height:30px}nav{width:100%;justify-content:space-between;gap:10px;border-top:1px solid #27343d}nav a{min-height:38px;font-size:.82rem}.hero{padding:48px 0 52px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-art{grid-row:1;min-height:0;padding:0 0 8px;justify-self:center;width:min(100%,300px)}.hero-art:before{width:80%}.hero-art img{max-height:255px;width:230px}.hero-lockup{width:100%}.hero-wordmark{font-size:1.45rem}.hero-caption{font-size:.58rem}.hero h1{font-size:clamp(3rem,13vw,4.5rem);margin-top:15px}.hero-copy{font-size:1rem}.signal-grid{grid-template-columns:repeat(2,1fr)}.signal-item{padding:16px 12px;border-bottom:1px solid #2b3942}.signal-item:nth-child(2){border-right:0}.signal-item:nth-child(3){padding-left:0;border-bottom:0}.signal-item:nth-child(4){border-bottom:0}section{padding:55px 0}.section-head{display:block}.portfolio-kicker{display:block;margin-top:14px}.grid,.rules,.about{grid-template-columns:1fr}.card{min-height:0;padding:20px}.contact-band{align-items:flex-start;flex-direction:column;padding:22px}}
 @media(max-width:380px){nav{gap:6px}nav a{font-size:.76rem}.brand{font-size:.82rem}.signal-item strong{font-size:.82rem}.hero h1{font-size:2.85rem}.hero-wordmark{font-size:1.28rem;letter-spacing:.12em}}
@@ -158,7 +165,8 @@ footer{padding:26px 0;background:#070b0e;border-top:1px solid #27343d;color:var(
     <article class="card"><div class="card-top"><span class="number">08 / OFFLINE AI</span><span class="tag future">Future</span></div><h3>OFFGRID</h3><p>A longer-term offline Rook companion concept exploring local AI, speech, persistent memory and optional connected operation. Planned as a future programme after the current foundations are stable; not yet in active build.</p><span class="no-link">Future programme</span></article>
     <article class="card"><div class="card-top"><span class="number">09 / RESEARCH</span><span class="tag future">Long-term R&amp;D</span></div><h3>Project Zeus</h3><p>HARCOM’s long-range research ambition for an original AI model, including architecture, training, evaluation and inference. This is a research goal, not an existing trained model.</p><span class="no-link">Research ambition</span></article>
   </div>
-  <div class="status-key" aria-label="Project status legend"><strong>Status guide</strong><span><span class="tag live">Live</span> Usable public release</span><span><span class="tag build">Development</span> Work in progress</span><span><span class="tag private">Private</span> Internal work</span><span><span class="tag future">Future</span> Not yet started</span></div>\n  <div class="note"><strong>Our status promise:</strong> “Live” means there is a usable release. “Development” means work is in progress and may not be ready for general use. “Private” means internal work, not a public product. “Future” means an idea or programme that has not started building.</div>
+  <div class="status-key" aria-label="Project status legend"><strong>Status guide</strong><span><span class="tag live">Live</span> Usable public release</span><span><span class="tag build">Development</span> Work in progress</span><span><span class="tag private">Private</span> Internal work</span><span><span class="tag future">Future</span> Not yet started</span></div>
+  <div class="note"><strong>Our status promise:</strong> “Live” means there is a usable release. “Development” means work is in progress and may not be ready for general use. “Private” means internal work, not a public product. “Future” means an idea or programme that has not started building.</div>
 </div></section>
 <section><div class="wrap"><div class="eyebrow">How we operate</div><h2>Reliability is the product</h2><p class="intro">The Rook Engineering Protocol guides how work moves from idea to release. The standard is simple: protect what works, prove what changes and keep the human in command.</p>
   <div class="rules">
