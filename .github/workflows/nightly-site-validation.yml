@@ -5,7 +5,9 @@ on:
     - cron: '47 5 * * *'
   workflow_dispatch:
   push:
-    branches: ['main', 'automation/**']\n  pull_request:\n    branches: ['main']
+    branches: ['main', 'automation/**']
+  pull_request:
+    branches: ['main']
 
 permissions:
   contents: read
@@ -21,8 +23,6 @@ jobs:
     steps:
       - name: Check out site
         uses: actions/checkout@v4
-        with:
-          ref: main
       - name: Validate HTML structure, local assets and internal anchors
         run: |
           python3 - <<'PY'
