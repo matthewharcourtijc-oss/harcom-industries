@@ -25,7 +25,7 @@ Official public website and portfolio for HARCOM Industries.
 - Responsive graphite / gunmetal design with HARCOM-orange and icy-blue accents, compact mobile navigation and reduced-motion support.
 - Semantic page structure, visible keyboard focus, accessible navigation labels, social-sharing metadata and a status legend for portfolio entries.
 - Local system fonts; no third-party hosted font dependency.
-- Brand artwork is stored in this repository.
+- The public site uses the canonical master artwork `Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png` for the full logo, social previews and favicon; the compact header mark is cropped from that same source. Do not substitute the legacy hand-drawn SVG or recreate the wordmark in CSS.
 - No analytics or tracking scripts are intentionally included.
 - Private project repositories and internal operational details are not linked or disclosed.
 
