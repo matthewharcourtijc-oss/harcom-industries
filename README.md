@@ -22,7 +22,8 @@ Official public website and portfolio for HARCOM Industries.
 ## Website implementation
 
 - Single static HTML page hosted on GitHub Pages.
-- Responsive graphite / gunmetal design with HARCOM-orange and icy-blue accents, compact mobile navigation and reduced-motion support.\n- Semantic page structure, visible keyboard focus, accessible navigation labels, social-sharing metadata and a status legend for portfolio entries.
+- Responsive graphite / gunmetal design with HARCOM-orange and icy-blue accents, compact mobile navigation and reduced-motion support.
+- Semantic page structure, visible keyboard focus, accessible navigation labels, social-sharing metadata and a status legend for portfolio entries.
 - Local system fonts; no third-party hosted font dependency.
 - Brand artwork is stored in this repository.
 - No analytics or tracking scripts are intentionally included.
