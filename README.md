@@ -43,8 +43,10 @@ This report deliberately excludes source code, internal architecture, security c
 - Responsive graphite / gunmetal design with HARCOM-orange and icy-blue accents, compact mobile navigation and reduced-motion support.
 - Semantic page structure, visible keyboard focus, accessible navigation labels, social-sharing metadata and a status legend for portfolio entries.
 - Local system fonts; no third-party hosted font dependency.
-- The public site uses the canonical master artwork `Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png` for the full logo, social previews and favicon; the compact header mark is cropped from that same source. Do not substitute the legacy hand-drawn SVG or recreate the wordmark in CSS.
-- No analytics or tracking scripts are intentionally included.
+- The public site uses the canonical master artwork `Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png` for the full logo, social previews and favicon. The same complete official artwork is used in the header and hero; no alternate or reconstructed Viking mark is used.
+- No analytics, tracking scripts, forms, account system or third-party hosted fonts are intentionally included.
+- A restrictive browser Content Security Policy permits only same-origin images, inline site styles and no scripts or network connections. GitHub Pages remains the hosting provider and may log visitor IP addresses for security purposes.
+- The repository contains only the public presentation layer, policies, brand artwork and site code. Private application source, signing keys, credentials, unreleased assets and sensitive records must remain outside it.
 - Private project repositories and internal operational details are not linked or disclosed.
 
 ## Release and accuracy rules
