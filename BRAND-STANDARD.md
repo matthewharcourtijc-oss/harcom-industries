@@ -1,54 +1,34 @@
-# HARCOM Industries — Shared Brand Standard
+# HARCOM Industries — public brand standard
 
-**Status:** Canonical design guidance for all HARCOM Industries projects.  
-**Owner:** HARCOM Industries  
-**Copyright:** © 2026 HARCOM Industries. All rights reserved.
+**Owner / rights holder:** Relevant human creator or lawful rights holder, as applicable.  
+**Brand:** HARCOM Industries.  
+**Copyright:** © 2026, to the extent rights are held by the relevant rights holder.
 
-## Brand rule
+## Official identity
 
-Use the supplied official HARCOM Industries logo: the black Viking-head silhouette, HARCOM orange beard and eyes, HARCOM INDUSTRIES wordmark, and Celtic-knot divider. Do not redraw, replace, recolour, crop away the wordmark for primary branding, or substitute a generic letter badge. Small app icons may use a carefully derived mark only when the full logo cannot fit; the full logo must remain available in the About/help/brand area.
+Use only the supplied official HARCOM Industries artwork:
+`Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png`
 
-## Shared palette
+The artwork includes the black Viking-head silhouette, HARCOM orange beard and eyes, full HARCOM INDUSTRIES wordmark and Norse-knot divider. Do not replace it with generic Viking artwork, reconstruct the wordmark in text, crop away the wordmark in primary branding, or recolour the master artwork.
 
-- Graphite / near-black foundations: `#0D1217`, `#171D23`
-- Gunmetal panels: `#202A33`, `#263642`
-- Steel borders and text: `#526572`, `#AAB9C2`
-- Icy-blue interaction and information: `#9EDCF2`, `#BCECFF` (use `#BCECFF`)
-- HARCOM orange: `#FF7518`; accent orange may use `#FF8C1A`
-- Safe/ready status: muted green; warnings and destructive actions must remain visually distinct.
+## Public visual language
 
-## Interaction and layout principles
+- **Foundation:** true black and deep graphite.
+- **Structure:** gunmetal panels, restrained steel borders and clear spacing.
+- **Brand accent:** HARCOM orange `#FF7518`; lighter orange may be used for emphasis.
+- **Information accent:** icy blue for links and informational states.
+- **Typography:** system fonts only; no remote font dependency.
+- **Tone:** precise, capable, restrained and unmistakably HARCOM. Strong visual identity without decorative clutter.
 
-- Use dark gunmetal surfaces, clear typography, generous touch targets, consistent spacing and readable contrast.
-- Icy blue is for information, focus and ordinary actions; orange is for brand accents, selected emphasis and warnings.
-- Prefer functional, restrained technical detailing over decorative clutter.
-- Preserve keyboard/screen-reader labels, visible focus states, reduced-motion preferences and mobile responsiveness.
-- Do not imply a product is offline, encrypted, backed up, verified or secure unless that state is true and clearly scoped.
-- No product should depend on remote fonts or decorative remote assets for its core interface. Offline products must cache all local brand assets.
+## Accessibility and resilience
 
-## Product expression
+- Maintain readable contrast, semantic headings, keyboard focus and descriptive image text.
+- Preserve mobile layouts and reduced-motion preferences.
+- Keep the page functional without JavaScript or third-party services.
+- Do not claim encryption, offline support, backup, security certification or independent review unless verified for the specific product and release.
 
-- **HARCOM Vault:** secure-storage terminal; official logo, precise status, recovery and security controls.
-- **Rook’s Field Companion:** rugged field terminal; same logo and palette, optimised for outdoor reading and one-handed use.
-- **Viking AI Council:** command-and-analysis interface; shared identity, with distinct voices and clear evidence/status reporting.
-- **OFFGRID:** future offline companion; shared identity, reliability-first, with no implementation until its project is authorised.
-- **Void Writers:** proposed four-agent software engineering system; human authority, isolated tools and independent verification are mandatory.
-- **Project Zeus:** long-term original AI model research programme; do not imply a model or training system exists before it is built.
-- **HARCOM Industries website:** public corporate identity and product directory; distinguish live products from plans and research.
+## Publication boundary
 
-## Release and safety rules
+This file describes only the public brand treatment. It must not contain internal product names, unreleased concepts, private architecture, source references, security controls, customer details or operational plans.
 
-- Implement changes on a development branch when a working baseline exists.
-- Keep live releases intact until validation passes.
-- For Android, CI success is not the same as a physical Samsung device test.
-- For offline web apps, validate the complete app shell and service-worker cache before publishing.
-- Do not modify a frozen baseline merely to apply branding; record the work and resume after its scheduled review.
-- Do not claim deployment until the production workflow reports success and the published page has been checked.
-
-## Rollout status — 3 November 2026
-
-- Official website displays the supplied HARCOM Industries logo; product portfolio and roadmap refresh is in review.
-- Field Companion official logo and launcher icon changes are merged. Android install flow is merged; a separate service-worker cache refresh remains under review. Consumer-facing release remains v0.9.9.
-- HARCOM Vault v0.7.4 brand-update PR has passed source guards, unit tests, lint, APK assembly and API 35 emulator instrumentation. Physical Samsung update validation and merge remain outstanding. The app is not independently audited or security-certified.
-- Viking AI Council v1.1 is deployed. Its 4 November 2026 09:00 UTC review run is scheduled; do not modify the engine before its report and health JSON are inspected.
-- Void Writers is in concept/design only. OFFGRID is a future programme. Project Zeus is a long-term AI R&D ambition; none is represented as a shipped product.
+© 2026 HARCOM Industries. All rights reserved, subject to the rights and qualifications in COPYRIGHT-NOTICE.md.
