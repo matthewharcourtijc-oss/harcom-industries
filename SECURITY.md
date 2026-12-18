@@ -2,16 +2,35 @@
 
 ## Scope
 
-This repository contains the public HARCOM Industries static website only. It must not contain credentials, API keys, signing keys, private project source, personal data, internal operational documents or unreleased product assets.
+This repository is the public presentation website only. It is intentionally kept small and contains no product source code, customer portal, account system or confidential data store.
 
-## Reporting a vulnerability
+## Reporting a concern
 
-Please do not publish exploit details, secrets or personal data in a public issue. Use GitHub's private vulnerability reporting feature for this repository if it is enabled. Otherwise contact the repository owner privately through GitHub before disclosing details publicly.
+Do not publish passwords, access tokens, personal information, exploit instructions or sensitive evidence in a public issue or pull request.
 
-## Handling rules
+Use GitHub's private vulnerability reporting facility for this repository if it is enabled. If it is not available, contact the repository owner privately through the GitHub profile. Include only the minimum information needed to identify the concern. Do not test against systems you do not own or have explicit permission to assess.
 
-- Never commit secrets. Rotate any credential that is accidentally exposed; deleting a file from the latest commit does not remove it from Git history.
-- Keep proprietary application source and internal project repositories private.
-- Treat all public website files and published reports as public and copyable.
-- Publish only high-level progress information that has been reviewed for confidentiality and accuracy.
-- Review dependencies and GitHub Actions permissions before adding new automation.
+## Non-negotiable handling rules
+
+- Never commit secrets, private keys, certificates, recovery phrases, API tokens or credentials.
+- Never commit private application source, internal project archives, customer records, personal data, device identifiers or unreleased assets.
+- Treat all branches, commits, pull requests, workflow logs and historical revisions as public.
+- If a secret is exposed, revoke or rotate it immediately. Removing the file from the latest revision does not make the credential safe and does not erase Git history.
+- If personal information is exposed, stop further publication and assess the affected copies and history; do not assume a new commit removes earlier exposure.
+- Keep private products and engineering in separate private repositories with least-privilege access and multi-factor authentication.
+- Review workflow permissions, third-party actions and every public diff before merging.
+- Keep the main branch protected against force pushes and deletion, and require a pull request plus passing validation where the account settings permit it.
+
+## Website controls
+
+The page is static and has no JavaScript, forms, login, analytics or third-party resource dependencies. Its meta-delivered Content Security Policy blocks scripts, network connections, forms, frames, objects, media and remote assets. GitHub Pages controls the HTTP response headers and visitor-IP logging; this repository cannot override the hosting provider's infrastructure.
+
+## Incident response
+
+1. Preserve the relevant commit, URL and timestamp without reposting sensitive content.
+2. Revoke/rotate exposed credentials first; assume a copied secret remains compromised.
+3. Remove the exposed material from the current public tree.
+4. Assess Git history, forks, caches, workflow logs and published artifacts. History rewriting or cache removal may be required, but does not guarantee that copies disappear.
+5. Review the cause and add a prevention check before resuming publication.
+
+Security claims are limited to controls that have actually been implemented and verified. This policy is not a certification or guarantee of security.
