@@ -6,9 +6,14 @@ This repository contains the deliberately limited, public-facing HARCOM Industri
 
 ## Public portfolio
 
-- **UPLINK: EVOLUTION** — an original fictional cyber-operations strategy game in development. No finished public release is claimed.
-- **Rook’s Field Companion** — public consumer release v0.9.9. Its browser version stores data locally and does not encrypt it. Do not store sensitive information in that browser version.
-- Other research and engineering programmes are intentionally not catalogued here. Their names, roadmaps, source, architecture and unreleased assets are kept out of this public repository.
+The site lists approved public products and high-level development programmes. The automatic refresh queries only these explicitly allowlisted public repositories:
+
+- **Rook’s Field Companion** — its latest published release tag is refreshed automatically.
+- **HARCOM Cyclopedia** — its public repository status is refreshed automatically.
+- **Cyber Operations Simulation** — an original fictional cyber-operations strategy and learning game in development; progress claims remain manually approved.
+- Other programmes are described at a high level only. Private repository content is never queried by the website workflow.
+
+The refresh runs daily and can also be started manually. It reads public repository metadata and latest release information, validates the generated page, and deploys the static site. It does not infer completion percentages from commits or repository activity.
 
 ## Public-data rule
 
