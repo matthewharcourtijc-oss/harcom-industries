@@ -1,11 +1,11 @@
-name: Nightly HARCOM Industries site validation
+name: HARCOM public-site validation
 
 on:
   schedule:
     - cron: '47 5 * * *'
   workflow_dispatch:
   push:
-    branches: ['main', 'automation/**']
+    branches: ['main', 'security/**']
   pull_request:
     branches: ['main']
 
@@ -13,28 +13,29 @@ permissions:
   contents: read
 
 concurrency:
-  group: harcom-industries-site-validation
-  cancel-in-progress: false
+  group: harcom-public-site-validation
+  cancel-in-progress: true
 
 jobs:
   validate:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - name: Check out site
-        uses: actions/checkout@v4
-      - name: Validate HTML structure, local assets and internal anchors
+      - name: Check out public site
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Validate structure, local assets, security boundary and public files
         run: |
           python3 - <<'PY'
           from html.parser import HTMLParser
           from pathlib import Path
           from urllib.parse import urlparse
-          import sys
+          import re
 
           root = Path(".")
           page = root / "index.html"
           if not page.is_file():
-              raise SystemExit("index.html is missing")
+              raise SystemExit("FAIL: index.html is missing")
+          source = page.read_text(encoding="utf-8")
 
           class Audit(HTMLParser):
               def __init__(self):
@@ -42,41 +43,107 @@ jobs:
                   self.ids = set()
                   self.fragments = []
                   self.local_assets = []
+                  self.forbidden = []
+                  self.external_resources = []
+                  self.inline_handlers = []
+                  self.csp = ""
                   self.title = False
                   self.h1 = False
                   self.in_title = False
                   self.in_h1 = False
+
               def handle_starttag(self, tag, attrs):
                   attrs = dict(attrs)
                   ident = attrs.get("id")
                   if ident:
                       if ident in self.ids:
-                          raise SystemExit(f"Duplicate HTML id: {ident}")
+                          self.forbidden.append("duplicate id: " + ident)
                       self.ids.add(ident)
-                  if tag == "title": self.in_title = True
-                  if tag == "h1": self.in_h1 = True
+                  if tag in {"script", "form", "iframe", "frame", "object", "embed"}:
+                      self.forbidden.append("forbidden element: " + tag)
+                  for name, value in attrs.items():
+                      if name.lower().startswith("on"):
+                          self.inline_handlers.append(name)
                   href = attrs.get("href", "")
                   if href.startswith("#") and len(href) > 1:
                       self.fragments.append(href[1:])
+                  if href.lower().startswith("javascript:"):
+                      self.forbidden.append("javascript: URL")
                   src = attrs.get("src", "")
-                  if src and not urlparse(src).scheme and not src.startswith("//"):
-                      self.local_assets.append(src.split("?", 1)[0])
+                  if src:
+                      parsed = urlparse(src)
+                      if parsed.scheme or src.startswith("//"):
+                          self.external_resources.append(src)
+                      else:
+                          self.local_assets.append(src.split("?", 1)[0])
+                  if tag == "meta" and attrs.get("http-equiv", "").lower() == "content-security-policy":
+                      self.csp = attrs.get("content", "")
+                  if tag == "title": self.in_title = True
+                  if tag == "h1": self.in_h1 = True
+
               def handle_endtag(self, tag):
                   if tag == "title": self.in_title = False
                   if tag == "h1": self.in_h1 = False
+
               def handle_data(self, data):
                   if self.in_title and data.strip(): self.title = True
                   if self.in_h1 and data.strip(): self.h1 = True
 
           audit = Audit()
-          audit.feed(page.read_text(encoding="utf-8"))
-          if not audit.title or not audit.h1:
-              raise SystemExit("Page title or primary heading is missing")
+          audit.feed(source)
+          audit.close()
+
           missing_fragments = sorted(set(audit.fragments) - audit.ids)
-          if missing_fragments:
-              raise SystemExit(f"Broken internal anchors: {missing_fragments}")
           missing_assets = [src for src in audit.local_assets if not (root / src).is_file()]
+          if not audit.title or not audit.h1:
+              audit.forbidden.append("missing title or primary heading")
+          if missing_fragments:
+              audit.forbidden.append("broken internal anchors: " + ", ".join(missing_fragments))
           if missing_assets:
-              raise SystemExit(f"Missing local assets: {missing_assets}")
-          print(f"Site structure passed: {len(audit.ids)} unique IDs, {len(audit.fragments)} internal links, {len(audit.local_assets)} local assets.")
+              audit.forbidden.append("missing local assets: " + ", ".join(missing_assets))
+          if audit.external_resources:
+              audit.forbidden.append("remote subresource: " + ", ".join(audit.external_resources))
+          if audit.inline_handlers:
+              audit.forbidden.append("inline event handler: " + ", ".join(audit.inline_handlers))
+
+          required_csp = [
+              "default-src 'none'", "script-src 'none'", "connect-src 'none'",
+              "object-src 'none'", "base-uri 'none'", "form-action 'none'",
+              "frame-src 'none'", "img-src 'self'"
+          ]
+          for directive in required_csp:
+              if directive not in audit.csp:
+                  audit.forbidden.append("CSP missing: " + directive)
+
+          public_text = [
+              root / "README.md", root / "SECURITY.md",
+              root / "COPYRIGHT-NOTICE.md", root / "BRAND-STANDARD.md"
+          ]
+          secret_patterns = [
+              re.compile(r"AKIA[0-9A-Z]{16}"),
+              re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
+              re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}"),
+              re.compile(r"xox[baprs]-[A-Za-z0-9-]{15,}"),
+              re.compile(r"-----BEGIN (?:RSA |OPENSSH |EC |)PRIVATE KEY-----")
+          ]
+          for path in public_text:
+              if not path.is_file():
+                  audit.forbidden.append("missing public policy file: " + str(path))
+                  continue
+              content = path.read_text(encoding="utf-8")
+              for pattern in secret_patterns:
+                  if pattern.search(content):
+                      audit.forbidden.append("possible credential material in " + str(path))
+
+          if "script-src 'none'" not in audit.csp or "<script" in source.lower():
+              audit.forbidden.append("active script surface detected")
+          if audit.forbidden:
+              raise SystemExit("PUBLIC SITE VALIDATION FAILED:\n- " + "\n- ".join(audit.forbidden))
+
+          print("PASS: title and H1")
+          print(f"PASS: {len(audit.ids)} unique IDs and {len(audit.fragments)} internal anchors")
+          print(f"PASS: {len(audit.local_assets)} local assets exist; no remote subresources")
+          print("PASS: no scripts, forms, frames, embeds or inline event handlers")
+          print("PASS: restrictive Content Security Policy")
+          print("PASS: public policy files present; no common credential patterns detected")
           PY
