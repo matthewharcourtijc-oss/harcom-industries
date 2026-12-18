@@ -23,7 +23,7 @@ Use GitHub's private vulnerability reporting facility for this repository if it 
 
 ## Website controls
 
-The page is static and has no JavaScript, forms, login, analytics or third-party resource dependencies. Its meta-delivered Content Security Policy blocks scripts, network connections, forms, frames, objects, media and remote assets. GitHub Pages controls the HTTP response headers and visitor-IP logging; this repository cannot override the hosting provider's infrastructure.
+The page is static and has no JavaScript, forms, login, analytics or third-party resource dependencies. Its meta-delivered Content Security Policy blocks scripts, page-initiated network connections, forms, outbound frames, objects, media and remote assets. Because GitHub Pages does not expose custom response headers through this repository, the meta policy cannot set frame-ancestors or provide every header-level clickjacking defence. GitHub Pages controls the HTTP response headers and visitor-IP logging; this repository cannot override the hosting provider's infrastructure.
 
 ## Incident response
 

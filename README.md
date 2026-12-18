@@ -27,7 +27,7 @@ Private product repositories and working files must remain in access-controlled 
 
 - One static HTML page; no JavaScript, login, form, analytics, advertising, tracking code or third-party hosted fonts.
 - Only the official HARCOM logo is loaded as a local image.
-- A restrictive Content Security Policy blocks scripts, network connections, embedded content, media, forms and external resource loading.
+- A restrictive Content Security Policy blocks scripts, page-initiated network connections, external frames, media, forms and external resource loading. The meta policy does not provide an HTTP-header-level frame-ancestors control.
 - No visitor-submitted data is intentionally collected by this page. GitHub states that GitHub Pages logs visitor IP addresses for security purposes; this is controlled by the hosting provider.
 - Security policy: [SECURITY.md](SECURITY.md).
 - Rights notice: [COPYRIGHT-NOTICE.md](COPYRIGHT-NOTICE.md).
