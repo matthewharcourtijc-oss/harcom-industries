@@ -1,0 +1,62 @@
+name: HARCOM automatic public portfolio refresh
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: harcom-pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  refresh-and-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out public website
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Refresh allowlisted public project metadata
+        run: python3 scripts/update_public_portfolio.py
+      - name: Validate refreshed page and data scope
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import json
+          class Audit(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.ids=set(); self.errors=[]; self.scripts=0; self.forms=0
+              def handle_starttag(self, tag, attrs):
+                  attrs=dict(attrs); ident=attrs.get("id")
+                  if ident and ident in self.ids: self.errors.append("duplicate id: "+ident)
+                  if ident: self.ids.add(ident)
+                  if tag=="script": self.scripts+=1
+                  if tag=="form": self.forms+=1
+                  if tag in {"iframe","frame","object","embed"}: self.errors.append("forbidden element: "+tag)
+                  if any(k.lower().startswith("on") for k in attrs): self.errors.append("inline event handler")
+          page=Path("index.html").read_text(encoding="utf-8"); audit=Audit(); audit.feed(page)
+          data=json.loads(Path("public-portfolio-status.json").read_text(encoding="utf-8"))
+          if audit.errors or audit.scripts or audit.forms: raise SystemExit("HTML audit failed: "+repr(audit.errors))
+          if len(data.get("projects",{})) != 2: raise SystemExit("Unexpected portfolio data scope")
+          if "default-src 'none'" not in page or "script-src 'none'" not in page: raise SystemExit("CSP missing")
+          if "UPLINK" in page.upper(): raise SystemExit("Retired project name found in page")
+          print("PASS: HTML safety, CSP and two-repository public allowlist")
+          PY
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload refreshed static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publish refreshed site
+        id: deployment
+        uses: actions/deploy-pages@v4
