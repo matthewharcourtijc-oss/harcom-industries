@@ -22,7 +22,7 @@
 <style>
 :root{
   color-scheme:dark;
-  --bg:#090d11;--surface:#111920;--surface-raised:#17222a;--surface-soft:#0d141a;
+  --bg:#000000;--surface:#080b0e;--surface-raised:#10161b;--surface-soft:#030506;
   --ink:#f2f5f6;--muted:#b1bec6;--quiet:#81909a;--line:#35434d;
   --orange:#ff7518;--orange-bright:#ff9a45;--ice:#bcecfa;--green:#9bd7ad;
   --max:1160px;--radius:10px;
@@ -38,16 +38,16 @@ img{max-width:100%;height:auto}
 .wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--orange);color:#111;padding:10px 14px;z-index:20}
 .skip:focus{left:12px}
-.top{position:sticky;top:0;z-index:10;background:#090d11ed;border-bottom:1px solid #27343d;backdrop-filter:blur(14px)}
+ .top{position:sticky;top:0;z-index:10;background:#000000f2;border-bottom:1px solid #27343d;backdrop-filter:blur(14px)}
 .bar{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;font-weight:950;letter-spacing:.075em;font-size:1.02rem}
-.brand-mark-wrap{width:34px;height:34px;flex:0 0 34px;display:block;overflow:hidden;border:1px solid #d5d0c7;border-radius:50%;background:#f3eee5}.brand-mark{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.65)}
+.brand{display:flex;align-items:center;width:190px;min-height:54px;color:var(--ink);text-decoration:none}
+.brand-mark-wrap{display:block;width:100%;height:54px;flex:0 0 100%;overflow:visible;background:transparent;border:0;border-radius:0}.brand-mark{display:block;width:100%;height:100%;object-fit:contain;object-position:left center;transform:none}
 .brand span{color:var(--orange)}
 nav{display:flex;align-items:center;gap:25px}
 nav a[aria-current="page"]{color:var(--orange-bright)}
 nav a{min-height:44px;display:inline-flex;align-items:center;color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:650}
 nav a:hover{color:var(--orange-bright)}
-.hero{position:relative;overflow:hidden;padding:clamp(58px,8vw,108px) 0 82px;background:radial-gradient(ellipse at 78% 36%,#273b48 0,transparent 42%),linear-gradient(115deg,#0b1116 0%,#0a1015 58%,#111b22 100%)}
+.hero{position:relative;overflow:hidden;padding:clamp(58px,8vw,108px) 0 82px;background:#000000}
 .hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.17;background-image:linear-gradient(#91a6b11a 1px,transparent 1px),linear-gradient(90deg,#91a6b11a 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(90deg,transparent,#000 50%,#000)}
 .hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);align-items:center;gap:54px}
 .eyebrow{display:flex;align-items:center;gap:11px;color:var(--orange-bright);font-size:.75rem;font-weight:900;letter-spacing:.19em;text-transform:uppercase}
@@ -62,7 +62,7 @@ nav a:hover{color:var(--orange-bright)}
 .btn.secondary:hover{border-color:var(--ice);background:#bcecfa12;color:#fff}
 .hero-art{position:relative;display:grid;place-items:center;align-content:center;gap:0;min-height:420px;padding:8px 0}
 .hero-art:before{content:none}
-.hero-art img{position:relative;width:min(100%,520px);max-height:none;object-fit:contain}.hero-art img.official-logo{padding:10px;border:1px solid #d5d0c7;border-radius:6px;background:#f3eee5;box-shadow:0 22px 45px #0008}
+.hero-art img{position:relative;width:min(100%,520px);max-height:none;object-fit:contain}.hero-art img.official-logo{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
 
 
 
@@ -118,22 +118,22 @@ h2{margin:10px 0 0;font-size:clamp(2rem,4.6vw,3.35rem);line-height:1.02;letter-s
 .person p{margin:4px 0 0;color:var(--muted)}
 .contact-band{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:28px;border:1px solid #4a5962;border-radius:7px;background:linear-gradient(110deg,#19252d,#111920)}
 .contact-band p{margin:7px 0 0;color:var(--muted)}
-footer{padding:26px 0;background:#070b0e;border-top:1px solid #27343d;color:var(--muted);font-size:.82rem}
+footer{padding:26px 0;background:#000000;border-top:1px solid #27343d;color:var(--muted);font-size:.82rem}
 .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .foot strong{color:var(--ink);letter-spacing:.06em}
 .foot a{color:var(--muted)}
 .foot a:hover{color:var(--orange-bright)}
-.progress-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}.progress-card{padding:22px;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:6px;background:linear-gradient(155deg,#19242c 0%,#111920 76%)}.progress-card .date{color:var(--orange-bright);font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.progress-card h3{margin:12px 0 9px;font-size:1.05rem;text-transform:uppercase}.progress-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.65}.progress-foot{margin-top:20px;color:var(--quiet);font-size:.82rem}.ip-notice{margin-top:22px;padding:18px 20px;border:1px solid #53616a;border-left:4px solid var(--orange);border-radius:5px;background:#0d141a;color:var(--muted);font-size:.88rem}.ip-notice strong{color:var(--ink)}
+.progress-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}.progress-card{padding:22px;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:6px;background:#080b0e}.progress-card .date{color:var(--orange-bright);font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.progress-card h3{margin:12px 0 9px;font-size:1.05rem;text-transform:uppercase}.progress-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.65}.progress-meter{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 8px}.progress-meter strong{color:var(--ink);font-size:1.45rem;font-variant-numeric:tabular-nums}.progress-meter span{color:var(--quiet);font-size:.72rem;text-align:right}.progress-track{height:9px;overflow:hidden;border:1px solid #38434a;border-radius:99px;background:#171d22}.progress-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#a92d17,#ff4a24)}.progress-foot{margin-top:20px;color:var(--quiet);font-size:.82rem}.ip-notice{margin-top:22px;padding:18px 20px;border:1px solid #53616a;border-left:4px solid var(--orange);border-radius:5px;background:#0d141a;color:var(--muted);font-size:.88rem}.ip-notice strong{color:var(--ink)}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr .72fr;gap:22px}.hero-art{min-height:300px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{min-height:250px}.signal-item{padding-inline:14px}}
-@media(max-width:650px){html{scroll-padding-top:118px}.wrap{width:min(var(--max),calc(100% - 32px))}.bar{min-height:0;gap:4px 12px;flex-wrap:wrap;padding-block:10px}.brand{font-size:.9rem}.brand-mark-wrap{width:30px;height:30px;flex-basis:30px}nav{width:100%;justify-content:space-between;gap:10px;border-top:1px solid #27343d}nav a{min-height:38px;font-size:.82rem}.hero{padding:48px 0 52px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-art{grid-row:1;min-height:0;padding:0 0 8px;justify-self:center;width:min(100%,300px)}.hero-art:before{display:none}.hero-art img{max-height:none;width:230px}.hero h1{font-size:clamp(3rem,13vw,4.5rem);margin-top:15px}.hero-copy{font-size:1rem}.signal-grid{grid-template-columns:repeat(2,1fr)}.signal-item{padding:16px 12px;border-bottom:1px solid #2b3942}.signal-item:nth-child(2){border-right:0}.signal-item:nth-child(3){padding-left:0;border-bottom:0}.signal-item:nth-child(4){border-bottom:0}section{padding:55px 0}.section-head{display:block}.portfolio-kicker{display:block;margin-top:14px}.grid,.rules,.about{grid-template-columns:1fr}.card{min-height:0;padding:20px}.progress-grid{grid-template-columns:1fr}.progress-card{padding:19px}.contact-band{align-items:flex-start;flex-direction:column;padding:22px}}
-@media(max-width:380px){nav{gap:6px}nav a{font-size:.76rem}.brand{font-size:.82rem}.signal-item strong{font-size:.82rem}.hero h1{font-size:2.85rem}}
+@media(max-width:650px){html{scroll-padding-top:118px}.wrap{width:min(var(--max),calc(100% - 32px))}.bar{min-height:0;gap:4px 12px;flex-wrap:wrap;padding-block:10px}.brand{width:160px;min-height:44px}.brand-mark-wrap{height:44px}nav{width:100%;justify-content:space-between;gap:10px;border-top:1px solid #27343d}nav a{min-height:38px;font-size:.82rem}.hero{padding:48px 0 52px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-art{grid-row:1;min-height:0;padding:0 0 8px;justify-self:center;width:min(100%,300px)}.hero-art:before{display:none}.hero-art img{max-height:none;width:230px}.hero h1{font-size:clamp(3rem,13vw,4.5rem);margin-top:15px}.hero-copy{font-size:1rem}.signal-grid{grid-template-columns:repeat(2,1fr)}.signal-item{padding:16px 12px;border-bottom:1px solid #2b3942}.signal-item:nth-child(2){border-right:0}.signal-item:nth-child(3){padding-left:0;border-bottom:0}.signal-item:nth-child(4){border-bottom:0}section{padding:55px 0}.section-head{display:block}.portfolio-kicker{display:block;margin-top:14px}.grid,.rules,.about{grid-template-columns:1fr}.card{min-height:0;padding:20px}.progress-grid{grid-template-columns:1fr}.progress-card{padding:19px}.contact-band{align-items:flex-start;flex-direction:column;padding:22px}}
+@media(max-width:380px){nav{gap:6px}nav a{font-size:.76rem}.brand{width:145px;min-height:40px}.brand-mark-wrap{height:40px}.signal-item strong{font-size:.82rem}.hero h1{font-size:2.85rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.card:hover,.btn:hover{transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-  <a class="brand" href="#top" aria-label="HARCOM Industries home"><span class="brand-mark-wrap" aria-hidden="true"><img class="brand-mark" src="Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png" alt=""></span><span>HARCOM <span>INDUSTRIES</span></span></a>
+  <a class="brand" href="#top" aria-label="HARCOM Industries home"><span class="brand-mark-wrap"><img class="brand-mark" src="Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png" alt="HARCOM Industries official Viking emblem and wordmark"></span></a>
   <nav aria-label="Main navigation"><a href="#portfolio">Portfolio</a><a href="#progress">Progress</a><a href="#principles">Principles</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main id="main">
@@ -172,11 +172,11 @@ footer{padding:26px 0;background:#070b0e;border-top:1px solid #27343d;color:var(
 <section id="progress"><div class="wrap">
   <div class="section-head"><div><div class="eyebrow">Evidence-led updates</div><h2>Progress reports</h2><p class="intro">A public view of delivery milestones and release readiness. We publish outcomes and honest limitations, not private source code, credentials, internal architecture or exploitable operational detail.</p></div><span class="portfolio-kicker">Updated 18 December 2026</span></div>
   <div class="progress-grid">
-    <article class="progress-card"><span class="date">18 Dec 2026 · Development</span><h3>UPLINK: EVOLUTION</h3><p>Development checkpoint v1.66.0. Static engineering checks and project-structure audits are passing. The gameplay regression suite is registered but has not been run in Godot. Full runtime validation, a complete playable journey and Android device acceptance remain outstanding. No public release is claimed.</p></article>
-    <article class="progress-card"><span class="date">18 Dec 2026 · Internal</span><h3>Engineering Control Centre</h3><p>The internal oversight programme remains private. Its governing principles are human approval, least privilege, traceable changes and independent verification. Detailed implementation, repository links and operational configuration are deliberately withheld from this public report.</p></article>
-    <article class="progress-card"><span class="date">18 Dec 2026 · Live product</span><h3>Rook’s Field Companion</h3><p>The public consumer release remains v0.9.9. The portfolio continues to distinguish the live release from later development work. Local browser data is not represented as encrypted storage.</p></article>
+    <article class="progress-card"><span class="date">18 Dec 2026 · Development</span><h3>UPLINK: EVOLUTION</h3><div class="progress-meter"><strong>60%</strong><span>3 of 5 delivery gates verified</span></div><div class="progress-track" role="progressbar" aria-label="UPLINK delivery gates verified" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><div class="progress-fill" style="width:60%"></div></div><p>Scope defined, working source checkpoint v1.66.0 exists, and static engineering checks pass. Godot runtime/gameplay validation, Android acceptance and release remain outstanding. This is a delivery-gate score, not a claim that 60% of all planned features are complete.</p></article>
+    <article class="progress-card"><span class="date">18 Dec 2026 · Internal</span><h3>Engineering Control Centre</h3><div class="progress-meter"><strong>60%</strong><span>3 of 5 delivery gates verified</span></div><div class="progress-track" role="progressbar" aria-label="Control Centre delivery gates verified" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><div class="progress-fill" style="width:60%"></div></div><p>Scope, private implementation baseline and the recorded 44/44-test baseline are established. Current production deployment and full device acceptance are not being claimed. Detailed implementation remains private.</p></article>
+    <article class="progress-card"><span class="date">18 Dec 2026 · Live product</span><h3>Rook’s Field Companion</h3><div class="progress-meter"><strong>100%</strong><span>Current v0.9.9 release gate delivered</span></div><div class="progress-track" role="progressbar" aria-label="Current Field Companion release milestone" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="progress-fill" style="width:100%"></div></div><p>The public consumer release v0.9.9 is live. 100% refers only to delivery of that release milestone, not the end of the product roadmap. Browser-local data is not encrypted.</p></article>
   </div>
-  <p class="progress-foot">Report standard: verified means supported by recorded checks; pending means not yet demonstrated. A registered test is not a passed test, and a source checkpoint is not a release.</p>
+  <p class="progress-foot">Scoring: one shared five-gate lifecycle — defined scope, working implementation, automated/static verification, target runtime/device acceptance, and release/deployment. Each gate is worth 20%. Percentages show verified gates, not lines of code or a guess at future scope. Projects without enough current evidence are shown as unscored rather than assigned invented percentages. A registered test is not a passed test, and a source checkpoint is not a release.</p>
   <div class="ip-notice"><strong>Intellectual property:</strong> HARCOM names, original branding, artwork, product concepts, documentation and software are protected works unless expressly stated otherwise. All rights reserved. No open-source licence or general permission to reproduce, adapt, redistribute or commercially exploit HARCOM materials is granted by this website. Public descriptions are intentionally high-level; private repositories and unreleased implementation details are not published here.</div>
 </div></section>
 <section><div class="wrap"><div class="eyebrow">How we operate</div><h2>Reliability is the product</h2><p class="intro">The Rook Engineering Protocol guides how work moves from idea to release. The standard is simple: protect what works, prove what changes and keep the human in command.</p>
