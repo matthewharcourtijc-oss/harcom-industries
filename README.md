@@ -19,6 +19,24 @@ Official public website and portfolio for HARCOM Industries.
 | OFFGRID | Future programme | Longer-term offline Rook companion concept exploring local AI, speech, memory and optional connected operation. Not started. |
 | Project Zeus | Long-term R&D | Research ambition for an original HARCOM AI model. No trained model exists. |
 
+## Public progression report — 18 December 2026
+
+| Project | Public status | Evidence and limits |
+|---|---|---|
+| UPLINK: EVOLUTION | Active development — v1.66.0 checkpoint | Static engineering checks pass. 145 gameplay regressions are registered but not executed. Godot runtime validation, full playable journey and Android device acceptance remain pending. Not a public release. |
+| HARCOM Engineering Control Centre | Private internal programme | Human approval, least privilege and evidence-led change control remain the public design principles. Implementation details and repository links are withheld. |
+| Rook's Field Companion | Live — v0.9.9 | Public consumer release remains v0.9.9. Browser-local data is not encrypted. |
+
+This report deliberately excludes source code, internal architecture, security configurations, unreleased assets, credentials and operational details. A registered test is not a passed test; a source checkpoint is not a release.
+
+## Intellectual property and security
+
+- The website repository is public because it currently serves the GitHub Pages site on the account's current hosting tier. Treat every file in it as public and copyable.
+- No open-source licence is granted for HARCOM original materials. See [COPYRIGHT-NOTICE.md](COPYRIGHT-NOTICE.md).
+- Private application repositories, source archives, signing keys, API credentials and unreleased assets must remain in access-controlled private storage.
+- [SECURITY.md](SECURITY.md) describes safe vulnerability reporting and handling.
+- Copyright notices establish the rights position; they do not technically prevent copying of public website content. The best protection is not to publish valuable confidential material.
+
 ## Website implementation
 
 - Single static HTML page hosted on GitHub Pages.
