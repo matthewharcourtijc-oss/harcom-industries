@@ -13,7 +13,7 @@ The site lists approved public products and high-level development programmes. T
 - **Cyber Operations Simulation** — an original fictional cyber-operations strategy and learning game in development; progress claims remain manually approved.
 - Other programmes are described at a high level only. Private repository content is never queried by the website workflow.
 
-The refresh runs daily and can also be started manually. It reads public repository metadata and latest release information, validates the generated page, and deploys the static site. It does not infer completion percentages from commits or repository activity.
+The refresh runs when approved updates are pushed to `main` and can also be started manually. It reads public repository metadata and latest release information, validates the generated page, and deploys the static site. It does not infer completion percentages from commits or repository activity.
 
 ## Public-data rule
 
