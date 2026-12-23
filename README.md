@@ -6,7 +6,7 @@ This repository contains the deliberately limited, public-facing HARCOM Industri
 
 ## Public portfolio
 
-The site lists approved public products and high-level development programmes. The automatic refresh queries only these explicitly allowlisted public repositories:
+The site lists approved public products and carefully limited high-level development programmes. Internal project names and private implementation details are not published. The automatic refresh queries only these explicitly allowlisted public repositories:
 
 - **Rook’s Field Companion** — its latest stable GitHub release is refreshed automatically; diagnostic prereleases are excluded.
 - **HARCOM Cyclopedia** — its public repository status is refreshed automatically.
@@ -30,8 +30,8 @@ Private product repositories and working files must remain in access-controlled 
 
 ## Website security
 
-- One static HTML page; no JavaScript, login, form, analytics, advertising, tracking code or third-party hosted fonts.
-- Only the official HARCOM logo is loaded as a local image.
+- A lightweight static multi-page site; no JavaScript, login, form, analytics, advertising, tracking code or third-party hosted fonts.
+- Only the official HARCOM logo is loaded as a local image. Shared styling is served from the site's own assets.
 - A restrictive Content Security Policy blocks scripts, page-initiated network connections, external frames, media, forms and external resource loading. The meta policy does not provide an HTTP-header-level frame-ancestors control.
 - No visitor-submitted data is intentionally collected by this page. GitHub states that GitHub Pages logs visitor IP addresses for security purposes; this is controlled by the hosting provider.
 - Security policy: [SECURITY.md](SECURITY.md).
