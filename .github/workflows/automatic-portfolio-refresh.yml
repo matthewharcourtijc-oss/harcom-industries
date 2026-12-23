@@ -56,9 +56,11 @@ jobs:
           data=json.loads(Path("public-portfolio-status.json").read_text(encoding="utf-8"))
           if audit.errors or audit.scripts or audit.forms: raise SystemExit("HTML audit failed: "+repr(audit.errors))
           if len(data.get("projects",{})) != 2: raise SystemExit("Unexpected portfolio data scope")
+          if page.count('<article class="card">') != 17: raise SystemExit("Expected 17 portfolio cards")
+          for required in ("Void Writers", "OFFGRID", "Project Zeus", "UPLINK: Evolution", "Paradox Vault"):
+              if required not in page: raise SystemExit("Missing portfolio entry: "+required)
           if "default-src 'none'" not in page or "script-src 'none'" not in page: raise SystemExit("CSP missing")
-          if "UPLINK" in page.upper(): raise SystemExit("Retired project name found in page")
-          print("PASS: HTML safety, CSP and two-repository public allowlist")
+          print("PASS: HTML safety, CSP, 17 portfolio entries and two-repository public allowlist")
           PY
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
