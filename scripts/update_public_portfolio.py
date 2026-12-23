@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Refresh only explicitly approved public portfolio metadata. Never query private repos."""
 from datetime import datetime, timezone
-from html import escape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -14,7 +13,12 @@ ALLOWLIST = {
     "rooks-field-companion": "matthewharcourtijc-oss/rooks-field-companion",
     "harcom-cyclopedia": "matthewharcourtijc-oss/harcom-cyclopedia",
 }
-HEADERS = {"Accept": "application/vnd.github+json", "User-Agent": "HARCOM-public-portfolio-refresh", "X-GitHub-Api-Version": "2022-11-28"}
+HEADERS = {
+    "Accept": "application/vnd.github+json",
+    "User-Agent": "HARCOM-public-portfolio-refresh",
+    "X-GitHub-Api-Version": "2022-11-28",
+}
+
 
 def get_json(url):
     request = Request(url, headers=HEADERS)
@@ -22,6 +26,7 @@ def get_json(url):
         if response.status != 200:
             raise RuntimeError(f"GitHub API HTTP {response.status}")
         return json.loads(response.read().decode("utf-8"))
+
 
 def main():
     html = INDEX.read_text(encoding="utf-8")
@@ -55,30 +60,6 @@ def main():
             "url": repo.get("html_url"),
         }
 
-    field_release = projects["rooks-field-companion"]["latest_release"]
-    if field_release and field_release["tag"]:
-        tag = escape(field_release["tag"])
-        html = html.replace("Live · public web app", "Live · " + tag)
-        html = html.replace(
-            "The public browser-based companion is available; no stable GitHub release was detected during the latest refresh.",
-            "Latest stable GitHub release: " + tag + ".",
-        )
-
-    title = "<h3>HARCOM Cyclopedia</h3>"
-    pos = html.find(title)
-    if pos < 0:
-        raise SystemExit("Cyclopedia title marker missing")
-    tag_start = html.rfind('<span class="tag build">Private development</span>', 0, pos)
-    if tag_start >= 0:
-        html = html[:tag_start] + html[tag_start:].replace(
-            '<span class="tag build">Private development</span>',
-            '<span class="tag build">Public development</span>', 1
-        )
-    html = html.replace(
-        '<span class="quiet-link">Private repository · Development details withheld</span>',
-        '<a href="https://github.com/matthewharcourtijc-oss/harcom-cyclopedia" rel="noopener noreferrer">View public repository</a>',
-    )
-
     snapshot = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source": "allowlisted public GitHub repository and latest-release metadata",
@@ -87,9 +68,10 @@ def main():
     (ROOT / "public-portfolio-status.json").write_text(
         json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    INDEX.write_text(html, encoding="utf-8")
     print("PASS: refreshed public metadata for " + ", ".join(sorted(projects)))
     print("PASS: private repositories were not queried")
+    print("PASS: website content was not rewritten by the metadata refresh")
+
 
 if __name__ == "__main__":
     try:
