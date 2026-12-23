@@ -126,8 +126,9 @@ footer{padding:25px 0;border-top:1px solid #27343b;background:#020303;color:var(
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="HARCOM Industries home"><img src="Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png" alt="Official HARCOM Industries Viking emblem and wordmark" width="520" height="520"></a>
     <nav aria-label="Main navigation">
-      <a href="#work">Our work</a>
-      <a href="#progress">Progress</a>
+      <a href="#work">Projects</a>
+      <a href="#journal">Journal</a>
+      <a href="#progress">Delivery</a>
       <a href="#principles">Principles</a>
       <a href="#protection">Protection</a>
     </nav>
@@ -161,7 +162,7 @@ footer{padding:25px 0;border-top:1px solid #27343b;background:#020303;color:var(
   <section class="alt" id="work">
     <div class="wrap">
       <div class="section-head">
-        <div><div class="eyebrow">Selected public work</div><h2>Built, tested, evolving.</h2><p class="intro">A portfolio of released products and active programmes. Private repositories are identified transparently, while source code, internal architecture and sensitive implementation details remain private.</p></div>
+        <div><div class="eyebrow">Selected public work</div><h2>Built, tested, evolving.</h2><p class="intro">A directory of public releases and active programmes. Each entry is labelled by what can currently be supported; private source, internal architecture and sensitive implementation details remain protected.</p></div>
         <span class="kicker">Public portfolio · 2026</span>
       </div>
       <div class="cards">
@@ -208,10 +209,10 @@ footer{padding:25px 0;border-top:1px solid #27343b;background:#020303;color:var(
           <span class="quiet-link">Private repository · Internal tooling withheld</span>
         </article>
         <article class="card">
-          <div class="card-top"><span class="number">09 / REFERENCE</span><span class="tag build">Private development</span></div>
+          <div class="card-top"><span class="number">09 / REFERENCE</span><span class="tag live">Public resource · v2.5.1</span></div>
           <h3>Apocalypse Cyclopedia</h3>
-          <p>A private reference and preparedness knowledge project. Its content and internal structure are not published on this site.</p>
-          <span class="quiet-link">Private repository · Details withheld</span>
+          <p>A preparedness and reference knowledge project. A city-edition HTML resource is published in the public repository; broader development status is not inferred from that file alone.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/harcom-apocalypse-cyclopedia/blob/main/HARCOM_Apocalypse_Cyclopedia_v2.5.1_City_Edition.html" rel="noopener noreferrer">Open v2.5.1 city edition</a>
         </article>
         <article class="card">
           <div class="card-top"><span class="number">10 / COMMUNITY</span><span class="tag build">Private development</span></div>
@@ -230,11 +231,59 @@ footer{padding:25px 0;border-top:1px solid #27343b;background:#020303;color:var(
     </div>
   </section>
 
+  <section class="alt" id="journal">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="eyebrow">Engineering journal</div><h2>Work recorded. Claims restrained.</h2><p class="intro">A short public record of meaningful engineering checkpoints. Entries describe repository changes, not automatic proof of a finished product or release.</p></div>
+        <span class="kicker">Verified source history · Dec–Nov 2026</span>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><span class="number">23 DEC 2026</span><span class="tag live">Published</span></div>
+          <h3>Public engineering headquarters updated</h3>
+          <p>The portfolio received a clearer project directory, an evidence-led engineering journal and refreshed delivery notes. Private implementation remains private.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/harcom-industries/commit/135aa8b357dbeb8615d8ec70b473c7fe1d956580" rel="noopener noreferrer">View website update commit</a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">18 DEC 2026</span><span class="tag build">Validation</span></div>
+          <h3>Control Centre validation check corrected</h3>
+          <p>A newline-handling defect in a validation workflow's syntax check was corrected. This records the source change only; it is not presented as a complete product acceptance result.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/harcom-engineering-control-centre/commit/0eb15f9a7e7e6c825f4a0a72f359bf0d518ee71e" rel="noopener noreferrer">View public commit record</a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">05 DEC 2026</span><span class="tag build">Access control</span></div>
+          <h3>Rook Core workflow permissions tightened</h3>
+          <p>Temporary automated write-back permission was removed after the dependency lock had been committed. The change reduces unnecessary workflow authority.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/rook-intelligence-framework/commit/59662aaad34ac07c18b20754add9cd2bd4d42db8" rel="noopener noreferrer">View public commit record</a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">12 NOV 2026</span><span class="tag live">Public resource</span></div>
+          <h3>Apocalypse Cyclopedia city edition</h3>
+          <p>A v2.5.1 city-edition HTML resource was added to the public reference repository. The linked file is a published artefact, not a claim that every planned edition is complete.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/harcom-apocalypse-cyclopedia/blob/main/HARCOM_Apocalypse_Cyclopedia_v2.5.1_City_Edition.html" rel="noopener noreferrer">Open v2.5.1 city edition</a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">07 NOV 2026</span><span class="tag build">Review pending</span></div>
+          <h3>Regression workflows held for provider review</h3>
+          <p>Automated regression workflows for the AI Council and Field Companion were changed to reusable workflows rather than remaining directly user-triggered. Provider review remains a separate acceptance gate.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/viking-ai-council/commit/c774489eda836abfb2a232bb911b354099b8b8c4" rel="noopener noreferrer">Council change record</a>
+          <span class="quiet-link">Field Companion change recorded in its repository.</span>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">04 NOV 2026</span><span class="tag build">Draft</span></div>
+          <h3>Vault recovery regression candidate prepared</h3>
+          <p>A nightly recovery-regression workflow was introduced as a draft candidate. It is not represented here as an approved, running or passed test suite.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/harcom-vault/commit/2ca23baf129af7b6b452e974889381b19bb63f98" rel="noopener noreferrer">View draft change record</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="progress">
     <div class="wrap">
       <div class="section-head">
-        <div><div class="eyebrow">Measured, not imagined</div><h2>Progress with proof.</h2><p class="intro">These figures describe verified delivery gates, not a guess at how much of an entire roadmap is complete.</p></div>
-        <span class="kicker">Last reviewed · 23 Dec 2026</span>
+        <div><div class="eyebrow">Measured, not imagined</div><h2>Progress with proof.</h2><p class="intro">This board reports the latest inspected repository evidence for selected programmes. It does not estimate whole-project completion.</p></div>
+        <span class="kicker">Evidence reviewed · 23 Dec 2026</span>
       </div>
       <article class="progress-card" style="margin-bottom:18px">
         <span class="date">Engineering update · 23 Dec 2026</span>
@@ -245,64 +294,42 @@ footer{padding:25px 0;border-top:1px solid #27343b;background:#020303;color:var(
       <div class="progress-grid">
         <!-- HARCOM_PROGRESS_START -->
         <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>Viking AI Council</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>Rook’s Field Companion</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>HARCOM Industries</h3>
-          <div class="progress-meter"><strong>Activity recorded</strong><span>72-hour window</span></div>
-          <p>Repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>HARCOM Vault</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>Paradox Vault</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>Rook Forge</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
+          <span class="date">Repository checkpoint · 18 Dec 2026</span>
           <h3>Engineering Control Centre</h3>
-          <div class="progress-meter"><strong>Activity recorded</strong><span>72-hour window</span></div>
-          <p>Repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
+          <div class="progress-meter"><strong>Validation updated</strong><span>Source change recorded</span></div>
+          <p>A newline-handling defect in a validation workflow syntax check was corrected. Product acceptance remains a separate gate.</p>
         </article>
         <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
+          <span class="date">Repository checkpoint · 05 Dec 2026</span>
           <h3>Rook Intelligence Framework</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
+          <div class="progress-meter"><strong>Permissions tightened</strong><span>Workflow authority reduced</span></div>
+          <p>Temporary workflow write-back permission was removed after the dependency lock was committed.</p>
         </article>
         <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
+          <span class="date">Repository checkpoint · 07 Nov 2026</span>
+          <h3>Viking AI Council</h3>
+          <div class="progress-meter"><strong>Provider review pending</strong><span>Workflow trigger adjusted</span></div>
+          <p>The test workflow was moved to a reusable-workflow trigger. Provider review remains pending; no test pass is implied.</p>
+        </article>
+        <article class="progress-card">
+          <span class="date">Repository checkpoint · 07 Nov 2026</span>
+          <h3>Rook’s Field Companion</h3>
+          <div class="progress-meter"><strong>Public release listed</strong><span>v0.9.9 · site record</span></div>
+          <p>The public site identifies v0.9.9 as the current release. Regression automation remains subject to provider review.</p>
+          <a href="https://matthewharcourtijc-oss.github.io/rooks-field-companion/" rel="noopener noreferrer">Open public release</a>
+        </article>
+        <article class="progress-card">
+          <span class="date">Repository checkpoint · 04 Nov 2026</span>
+          <h3>HARCOM Vault</h3>
+          <div class="progress-meter"><strong>Draft candidate</strong><span>Not a verified test run</span></div>
+          <p>A recovery-regression workflow exists as a draft candidate. No passing run or release is claimed.</p>
+        </article>
+        <article class="progress-card">
+          <span class="date">Repository checkpoint · 12 Nov 2026</span>
           <h3>Apocalypse Cyclopedia</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Portfolio evidence · 18 Dec 2026 · 16:12 UTC</span>
-          <h3>HARCOM Cyclopedia</h3>
-          <div class="progress-meter"><strong>No recent activity recorded</strong><span>72-hour window</span></div>
-          <p>No repository commits were recorded in the latest 72-hour evidence window. This is an activity indicator, not a completion percentage.</p>
+          <div class="progress-meter"><strong>Public resource</strong><span>v2.5.1 city edition</span></div>
+          <p>The city-edition HTML resource is present in the public repository; this does not establish completion of the wider project.</p>
+          <a href="https://github.com/matthewharcourtijc-oss/harcom-apocalypse-cyclopedia/blob/main/HARCOM_Apocalypse_Cyclopedia_v2.5.1_City_Edition.html" rel="noopener noreferrer">Open city edition</a>
         </article>
         <!-- HARCOM_PROGRESS_END -->
         <article class="progress-card">
