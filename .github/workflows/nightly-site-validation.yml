@@ -29,6 +29,7 @@ jobs:
           from html.parser import HTMLParser
           from pathlib import Path
           from urllib.parse import urlparse
+          from xml.etree import ElementTree as ET
           import re
 
           root = Path(".")
@@ -120,6 +121,22 @@ jobs:
               if directive not in audit.csp:
                   audit.forbidden.append("CSP missing: " + directive)
 
+          robots_path = root / "robots.txt"
+          sitemap_path = root / "sitemap.xml"
+          if not robots_path.is_file() or not sitemap_path.is_file():
+              audit.forbidden.append("robots.txt or sitemap.xml is missing")
+          else:
+              robots = robots_path.read_text(encoding="utf-8")
+              sitemap = sitemap_path.read_text(encoding="utf-8")
+              if "Sitemap: https://matthewharcourtijc-oss.github.io/harcom-industries/sitemap.xml" not in robots:
+                  audit.forbidden.append("robots.txt does not advertise the canonical sitemap")
+              if "https://matthewharcourtijc-oss.github.io/harcom-industries/" not in sitemap:
+                  audit.forbidden.append("sitemap does not contain the canonical website URL")
+              try:
+                  ET.parse(sitemap_path)
+              except ET.ParseError:
+                  audit.forbidden.append("sitemap.xml is not valid XML")
+
           public_text = [
               root / "README.md", root / "SECURITY.md",
               root / "COPYRIGHT-NOTICE.md", root / "BRAND-STANDARD.md"
@@ -150,5 +167,6 @@ jobs:
           print(f"PASS: {len(audit.local_assets)} local assets exist; no remote subresources")
           print("PASS: no scripts, forms, frames, embeds or inline event handlers")
           print("PASS: restrictive Content Security Policy")
+          print("PASS: robots.txt and valid canonical sitemap")
           print("PASS: public policy files present; no common credential patterns detected")
           PY
