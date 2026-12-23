@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#050607">
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="HARCOM Industries — public projects, releases and engineering progress. Independent technology. Human in command.">
+<meta name="description" content="HARCOM Industries builds independent software, security tools, simulations and practical technology. Human in command.">
 <meta name="robots" content="index,follow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'none'; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; manifest-src 'none'; worker-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://matthewharcourtijc-oss.github.io/harcom-industries/">
@@ -14,316 +14,42 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="HARCOM Industries">
-<meta property="og:title" content="HARCOM Industries — Built with purpose">
-<meta property="og:description" content="Independent technology. Human authority. Security by design.">
+<meta property="og:title" content="HARCOM Industries">
+<meta property="og:description" content="Independent technology. Human in command.">
 <meta property="og:url" content="https://matthewharcourtijc-oss.github.io/harcom-industries/">
 <meta property="og:image" content="https://matthewharcourtijc-oss.github.io/harcom-industries/Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="HARCOM Industries — Built with purpose">
-<meta name="twitter:description" content="Independent technology. Human authority. Security by design.">
-<meta name="twitter:image" content="https://matthewharcourtijc-oss.github.io/harcom-industries/Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png">
-<title>HARCOM Industries — Built with purpose</title>
+<title>HARCOM Industries</title>
 <style>
-:root{color-scheme:dark;--black:#050607;--deep:#090d10;--panel:#10171c;--panel2:#151e24;--line:#34434c;--line2:#52636e;--white:#f3f6f7;--muted:#b4c0c6;--quiet:#84939c;--orange:#ff7518;--orange2:#ff9a45;--ice:#bcecfa;--green:#a5d9b4;--max:1160px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{margin:0;background:var(--black);color:var(--white);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:var(--orange);color:#101418}
-a{color:var(--ice);text-underline-offset:4px}
-a:hover{color:#fff}
-a:focus-visible{outline:3px solid var(--orange2);outline-offset:4px;border-radius:3px}
-img{display:block;max-width:100%;height:auto}
-.wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
-.skip{position:absolute;left:-9999px;top:8px;z-index:50;padding:10px 14px;background:var(--orange);color:#111}
-.skip:focus{left:12px}
-.top{position:sticky;top:0;z-index:20;background:#050607f2;border-bottom:1px solid #28343b;backdrop-filter:blur(14px)}
-.bar{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;width:220px;min-height:62px;text-decoration:none}
-.brand img{width:100%;max-height:60px;object-fit:contain;object-position:left center}
-nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,28px)}
-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-size:.88rem;font-weight:750;text-decoration:none}
-nav a:hover{color:var(--orange2)}
-.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(62px,8vw,112px) 0 84px;background:radial-gradient(ellipse at 78% 48%,#ff751817 0,transparent 36%),linear-gradient(145deg,#080c0f 0%,#050607 58%)}
-.hero:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.17;background-image:linear-gradient(#82939d20 1px,transparent 1px),linear-gradient(90deg,#82939d20 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,transparent,#000 40%,#000)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr);align-items:center;gap:54px}
-.eyebrow{display:flex;align-items:center;gap:11px;color:var(--orange2);font-size:.72rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
-.eyebrow:before{content:"";width:30px;height:2px;background:var(--orange)}
-h1{max-width:780px;margin:22px 0 20px;font-size:clamp(3.35rem,7.7vw,6.8rem);font-weight:950;line-height:.9;letter-spacing:-.07em;text-transform:uppercase}
-h1 em{color:var(--orange);font-style:normal;text-shadow:0 10px 36px #ff75182d}
-.hero-copy{max-width:640px;margin:0;color:#c4cdd2;font-size:clamp(1.04rem,1.5vw,1.22rem);line-height:1.8}
-.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
-.btn{display:inline-flex;min-height:49px;align-items:center;justify-content:center;padding:12px 19px;border:1px solid var(--orange);border-radius:4px;background:var(--orange);color:#101418;font-weight:900;text-decoration:none;transition:background .18s ease,border-color .18s ease,transform .18s ease}
-.btn:hover{transform:translateY(-2px);background:var(--orange2);color:#101418}
-.btn.secondary{border-color:#687984;background:transparent;color:var(--white)}
-.btn.secondary:hover{border-color:var(--ice);background:#bcecfa12;color:#fff}
-.hero-art{display:grid;place-items:center;min-height:360px}
-.hero-art img{width:min(100%,500px);filter:drop-shadow(0 22px 36px #ff75181d)}
-.signal{border-block:1px solid var(--line);background:#10171c}
-.signal-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.signal-item{padding:21px 18px;border-right:1px solid #2b3941}
-.signal-item:first-child{padding-left:0}
-.signal-item:last-child{border:0}
-.signal-item strong{display:block;font-size:.9rem;letter-spacing:.07em;text-transform:uppercase}
-.signal-item span{display:block;margin-top:3px;color:var(--muted);font-size:.8rem}
-section{padding:78px 0;scroll-margin-top:100px}
-section.alt{border-block:1px solid #25323a;background:#080b0d}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:32px}
-.section-head>div{max-width:780px}
-h2{margin:10px 0 0;font-size:clamp(2.05rem,4.6vw,3.5rem);font-weight:930;line-height:1;letter-spacing:-.05em;text-transform:uppercase}
-.intro{max-width:760px;margin:15px 0 0;color:var(--muted);line-height:1.75}
-.kicker{color:var(--quiet);font-size:.72rem;font-weight:800;letter-spacing:.15em;text-align:right;text-transform:uppercase;white-space:nowrap}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
-.card{display:flex;min-width:0;min-height:260px;flex-direction:column;padding:25px;border:1px solid var(--line);border-top:3px solid var(--ice);border-radius:6px;background:linear-gradient(145deg,#172128,#0e1418 76%)}
-.card:nth-child(2){border-top-color:var(--orange)}
-.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.number{color:var(--quiet);font-size:.7rem;font-weight:900;letter-spacing:.14em}
-.tag{display:inline-flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid #597d8e;border-radius:3px;color:var(--ice);font-size:.65rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
-.tag:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.tag.live{border-color:#477d5c;color:var(--green)}
-.tag.build{border-color:#98501f;color:var(--orange2)}
-.card h3{margin:20px 0 9px;font-size:1.2rem;line-height:1.2;letter-spacing:.015em;text-transform:uppercase}
-.card p{margin:0 0 15px;color:var(--muted);font-size:.92rem;line-height:1.7}
-.card a{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;font-size:.88rem;font-weight:850;text-decoration:none}
-.card a:after{content:"↗";color:var(--orange);font-size:1.05rem}
-.card .quiet-link{margin-top:auto;padding-top:12px;color:var(--quiet);font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-.note{margin-top:22px;padding:17px 19px;border:1px solid #62472f;border-left:4px solid var(--orange);border-radius:4px;background:#15191c;color:var(--muted);font-size:.88rem}
-.note strong{color:var(--white)}
-.progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:30px}
-.progress-card{padding:23px;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:6px;background:#0b1013}
-.date{color:var(--orange2);font-size:.7rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
-.progress-card h3{margin:12px 0 8px;font-size:1.08rem;text-transform:uppercase}
-.progress-meter{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 9px}
-.progress-meter strong{font-size:1.5rem;font-variant-numeric:tabular-nums}
-.progress-meter span{color:var(--quiet);font-size:.73rem;text-align:right}
-.track{height:9px;overflow:hidden;border:1px solid #39464d;border-radius:99px;background:#1a2227}
-.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#bd4218,var(--orange2))}
-.progress-card p{margin:13px 0 0;color:var(--muted);font-size:.88rem;line-height:1.7}
-.progress-foot{margin-top:22px;color:var(--quiet);font-size:.8rem;line-height:1.7}
-.principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.principle{padding:23px;border:1px solid var(--line);border-radius:5px;background:var(--panel)}
-.principle b{color:var(--orange2);font-size:.7rem;letter-spacing:.15em}
-.principle h3{margin:11px 0 7px;font-size:1.02rem;text-transform:uppercase}
-.principle p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.7}
-.boundary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:27px}
-.boundary article{padding:21px;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:5px;background:#0b1013}
-.boundary b{color:var(--orange2);font-size:.68rem;letter-spacing:.14em}
-.boundary h3{margin:11px 0 7px;font-size:1rem;text-transform:uppercase}
-.boundary p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.7}
-.contact{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:30px;border:1px solid var(--line2);border-radius:6px;background:linear-gradient(110deg,#17232a,#0e1418)}
-.contact p{max-width:680px;margin:8px 0 0;color:var(--muted)}
-footer{padding:25px 0;border-top:1px solid #27343b;background:#020303;color:var(--muted);font-size:.8rem}
-.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.foot strong{color:var(--white);letter-spacing:.1em}
-.foot a{color:var(--muted)}
-.foot a:hover{color:var(--orange2)}
-@media(max-width:850px){.bar{flex-wrap:wrap;gap:5px 12px;padding:8px 0}.brand{width:178px;min-height:48px}.brand img{max-height:48px}nav{width:100%;flex-wrap:wrap;justify-content:flex-start;gap:0 16px;border-top:1px solid #27343b}nav a{min-height:39px;font-size:.78rem}html{scroll-padding-top:150px}section{scroll-margin-top:150px}.hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(230px,.9fr);gap:25px}.hero-art{min-height:280px}.signal-item{padding-inline:12px}}
-@media(max-width:650px){html{scroll-padding-top:150px}.wrap{width:calc(100% - 32px)}.bar{flex-wrap:wrap;gap:5px 12px;padding:8px 0}.brand{width:178px;min-height:48px}.brand img{max-height:48px}nav{width:100%;flex-wrap:wrap;justify-content:flex-start;gap:0 16px;border-top:1px solid #27343b}nav a{min-height:39px;font-size:.78rem}.hero{padding:42px 0 52px}.hero-grid{grid-template-columns:1fr;gap:17px}.hero-art{grid-row:1;min-height:0;width:min(100%,265px);justify-self:center}.hero-art img{width:100%}h1{margin-top:17px;font-size:clamp(3rem,13vw,4.6rem)}.hero-copy{font-size:1rem}.signal-grid{grid-template-columns:repeat(2,1fr)}.signal-item{padding:15px 12px;border-bottom:1px solid #2b3941}.signal-item:nth-child(2){border-right:0}.signal-item:nth-child(3){padding-left:0;border-bottom:0}.signal-item:nth-child(4){border-bottom:0}section{padding:55px 0;scroll-margin-top:150px}.section-head{display:block}.kicker{display:block;margin-top:14px;text-align:left}.cards,.progress-grid,.principles,.boundary{grid-template-columns:1fr}.card{min-height:0;padding:21px}.contact{align-items:flex-start;flex-direction:column;padding:22px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.btn:hover{transform:none}}
+:root{color-scheme:dark;--bg:#050607;--panel:#10171c;--line:#34434c;--white:#f3f6f7;--muted:#b4c0c6;--quiet:#87959d;--orange:#ff7518;--ice:#bcecfa;--green:#a5d9b4;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--ice);text-underline-offset:4px}a:hover{color:#fff}a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.top{border-bottom:1px solid #29353c;background:#080b0d}.bar{min-height:112px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:block;width:330px;flex:none}.brand img{display:block;width:100%;height:auto;max-height:100px;object-fit:contain;object-position:left center}nav{display:flex;flex-wrap:wrap;gap:10px 22px}nav a{color:var(--muted);font-size:.9rem;font-weight:750;text-decoration:none}.hero{padding:76px 0 64px;background:radial-gradient(ellipse at 85% 20%,#ff75181a,transparent 38%),linear-gradient(140deg,#0b1013,#050607 70%)}.eyebrow{color:var(--orange);font-size:.72rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase}h1{max-width:850px;margin:13px 0 15px;font-size:clamp(2.8rem,7vw,5.7rem);line-height:.98;letter-spacing:-.065em;text-transform:uppercase}h1 em{color:var(--orange);font-style:normal}.hero p{max-width:660px;margin:0;color:var(--muted);font-size:1.12rem}.hero-link{display:inline-block;margin-top:25px;padding:11px 17px;border-radius:3px;background:var(--orange);color:#101418;font-weight:900;text-decoration:none}.hero-link:hover{background:#ff9a45;color:#101418}.portfolio{padding:58px 0 72px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}h2{margin:7px 0 0;font-size:clamp(2rem,4vw,3.1rem);line-height:1;letter-spacing:-.05em;text-transform:uppercase}.section-head p{max-width:500px;margin:0;color:var(--quiet);font-size:.86rem}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{display:flex;min-height:190px;flex-direction:column;padding:22px;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:5px;background:linear-gradient(145deg,#151e24,#0c1114)}.card-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.type{color:var(--quiet);font-size:.68rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.status{color:var(--green);font-size:.68rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase}.status.build{color:#ffad70}.status.private{color:var(--ice)}h3{margin:17px 0 7px;font-size:1.14rem;line-height:1.2;text-transform:uppercase}.card p{margin:0 0 12px;color:var(--muted);font-size:.9rem}.card a{margin-top:auto;font-size:.86rem;font-weight:850;text-decoration:none}.card a:after{content:" ↗";color:var(--orange)}.bottom{padding:27px 0;border-top:1px solid #29353c;background:#080b0d}.bottom-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--quiet);font-size:.8rem}.bottom strong{color:var(--white);letter-spacing:.1em}.bottom a{color:var(--muted)}@media(max-width:760px){.bar{align-items:flex-start;flex-direction:column;padding:12px 0 15px;gap:10px}.brand{width:min(320px,82vw)}.brand img{max-height:92px}nav{gap:8px 17px}.hero{padding:53px 0 48px}.section-head{display:block}.section-head p{margin-top:12px}.cards{grid-template-columns:1fr}.card{min-height:0}.portfolio{padding:45px 0 55px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="HARCOM Industries home"><img src="Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png" alt="Official HARCOM Industries Viking emblem and wordmark" width="520" height="520"></a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Projects</a>
-      <a href="#releases">Releases</a>
-      <a href="#journal">Journal</a>
-      <a href="#progress">Delivery</a>
-      <a href="#principles">Principles</a>
-      <a href="#protection">Protection</a>
-    </nav>
-  </div>
-</header>
-<main id="main">
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">Independent technology · United Kingdom</div>
-        <h1>Built with <em>purpose.</em><br>Human in command.</h1>
-        <p class="hero-copy">We build practical technology with a clear standard: useful by design, secure by discipline, and always accountable to people. No smoke. No borrowed identity. No claims without evidence.</p>
-        <div class="actions">
-          <a class="btn" href="#work">Explore our work</a>
-          <a class="btn secondary" href="https://matthewharcourtijc-oss.github.io/rooks-field-companion/" rel="noopener noreferrer">Open Field Companion ↗</a>
-        </div>
-      </div>
-      <div class="hero-art"><img src="Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png" alt="HARCOM Industries official black Viking emblem, orange beard and eyes, full wordmark and Norse knot divider" width="520" height="520" fetchpriority="high" decoding="async"></div>
-    </div>
-  </section>
-
-  <div class="signal">
-    <div class="wrap signal-grid">
-      <div class="signal-item"><strong>Human authority</strong><span>People retain the final say.</span></div>
-      <div class="signal-item"><strong>Security-minded</strong><span>Least privilege. Deliberate exposure.</span></div>
-      <div class="signal-item"><strong>Built to endure</strong><span>Reliability before decoration.</span></div>
-      <div class="signal-item"><strong>Evidence-led</strong><span>Verified facts, honest limits.</span></div>
-    </div>
-  </div>
-
-  <section class="alt" id="work">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="eyebrow">Selected public work</div><h2>Built, tested, evolving.</h2><p class="intro">A directory of public releases and active programmes. Each entry is labelled by what can currently be supported; private source, internal architecture and sensitive implementation details remain protected.</p></div>
-        <span class="kicker">Public portfolio · 2026</span>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="number">01 / SIMULATION</span><span class="tag build">In development</span></div>
-          <h3>Cyber Operations Simulation</h3>
-          <p>An original strategy and learning game set in a fictional digital world. It explores investigation, systems thinking, simulated organisations and responsible cybersecurity concepts. In development; not a finished public release.</p>
-          <span class="quiet-link">Development programme · Public title to be confirmed</span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">02 / KNOWLEDGE</span><span class="tag live">Public development</span></div>
-          <h3>HARCOM Cyclopedia</h3>
-          <p>A structured knowledge and reference project focused on practical information, preparedness and accessible learning.</p>
-          <a href="https://github.com/matthewharcourtijc-oss/harcom-cyclopedia" rel="noopener noreferrer">View public repository</a>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">03 / PRIVATE PROGRAMMES</span><span class="tag build">Private development</span></div>
-          <h3>Additional engineering programmes</h3>
-          <p>Several further engineering, security, research and AI programmes are maintained in private repositories. Their names, source code and implementation details remain unpublished until separately approved for public release.</p>
-          <span class="quiet-link">Private work · Publication controlled</span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">04 / FIELD TOOL</span><span class="tag live">Live · public web app</span></div>
-          <h3>Rook’s Field Companion</h3>
-          <p>A practical field companion for notes, tasks, logs and reference material, designed for local-first use. The public browser-based companion is available; no stable GitHub release was detected during the latest refresh. Browser data is stored locally and is not encrypted; do not store sensitive information in that browser version.</p>
-          <a href="https://matthewharcourtijc-oss.github.io/rooks-field-companion/" rel="noopener noreferrer">Open the public web app</a>
-        </article>
-      </div>
-      <div class="note"><strong>Private does not mean invisible.</strong> Selected projects are listed here so visitors can see the breadth of HARCOM's work. Private repositories remain access-controlled; this page does not expose their source code or internal documentation.</div>
-    </div>
-  </section>
-
-  <section id="releases">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="eyebrow">Public release centre</div><h2>Available to explore.</h2><p class="intro">Only verified public destinations appear here. Stable packaged releases are listed only when a stable release exists; diagnostic builds and private archives are excluded.</p></div>
-        <span class="kicker">Public access only</span>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="number">01 / WEB APP</span><span class="tag live">Available</span></div>
-          <h3>Rook’s Field Companion</h3>
-          <p>The public browser-based companion for notes, tasks, logs and reference. Browser data is stored locally and is not encrypted; do not store sensitive information.</p>
-          <a href="https://matthewharcourtijc-oss.github.io/rooks-field-companion/" rel="noopener noreferrer">Open public web app</a>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">02 / REPOSITORY</span><span class="tag build">Public development</span></div>
-          <h3>HARCOM Cyclopedia</h3>
-          <p>The public development repository is available to browse. No stable packaged release is currently listed.</p>
-          <a href="https://github.com/matthewharcourtijc-oss/harcom-cyclopedia" rel="noopener noreferrer">Browse public repository</a>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">03 / IN DEVELOPMENT</span><span class="tag build">Not released</span></div>
-          <h3>Cyber Operations Simulation</h3>
-          <p>An original fictional simulation project in development. No public build or release is currently available.</p>
-          <span class="quiet-link">Release pending</span>
-        </article>
-      </div>
-      <div class="note"><strong>Release discipline:</strong> diagnostic builds, test packages, private archives and internal artefacts are not presented as production releases.</div>
-    </div>
-  </section>
-
-  <section class="alt" id="journal">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="eyebrow">Engineering journal</div><h2>Work recorded. Claims restrained.</h2><p class="intro">A short public record of meaningful engineering checkpoints. Entries describe repository changes, not automatic proof of a finished product or release.</p></div>
-        <span class="kicker">Verified source history · Dec–Nov 2026</span>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="number">23 DEC 2026</span><span class="tag live">Published</span></div>
-          <h3>Public engineering headquarters updated</h3>
-          <p>The portfolio received a clearer project directory, an evidence-led engineering journal and refreshed delivery notes. Private implementation remains private.</p>
-          <a href="https://github.com/matthewharcourtijc-oss/harcom-industries/commit/bb13d42633bc850b34f2926fa0791feff4ab526f" rel="noopener noreferrer">View final website update commit</a>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">NOV–DEC 2026</span><span class="tag build">Internal checkpoints</span></div>
-          <h3>Reliability and delivery work</h3>
-          <p>Selected private programmes received validation corrections, tighter workflow permissions and changes to regression-test automation. Some reviews remain pending, and draft recovery checks are not represented as passing tests or completed releases. Project names and implementation details are intentionally withheld.</p>
-          <span class="quiet-link">Private engineering · Evidence reviewed internally</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="progress">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="eyebrow">Measured, not imagined</div><h2>Progress with proof.</h2><p class="intro">This board reports the latest inspected repository evidence for selected programmes. It does not estimate whole-project completion.</p></div>
-        <span class="kicker">Evidence reviewed · 23 Dec 2026</span>
-      </div>
-      <article class="progress-card" style="margin-bottom:18px">
-        <span class="date">Engineering update · 23 Dec 2026</span>
-        <h3>Recent reliability and delivery work</h3>
-        <p>Recent work across HARCOM’s private engineering programmes has focused on stronger validation, recovery assurance and tighter release controls. Selected private programmes received validation corrections and tighter workflow permissions. Regression automation remains subject to provider review; no unverified test pass is claimed. A recovery-regression candidate remains in draft, not presented as a completed release.</p>
-        <p>Other active programmes, including the fictional cyber-operations simulation, remain in development. Private implementation details are deliberately withheld, and no completion percentages are inferred from commit activity.</p>
-      </article>
-      <div class="progress-grid">
-        <!-- HARCOM_PROGRESS_START -->
-        <article class="progress-card">
-          <span class="date">Internal engineering · Nov–Dec 2026</span>
-          <h3>Private programme checkpoints</h3>
-          <div class="progress-meter"><strong>Work in progress</strong><span>Not a release score</span></div>
-          <p>Recent source-level work includes validation corrections, reduced workflow privileges and regression-automation changes. Selected provider reviews remain pending; a recovery-check candidate remains a draft. No passing test or product acceptance is claimed.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Development · Cyber Operations Simulation</span><h3>Cyber Operations Simulation</h3>
-          <div class="progress-meter"><strong>In development</strong><span>Public status only</span></div>
-          <p>The project remains in development. Runtime, gameplay and target-device acceptance have not been published as verified milestones. No completion percentage is claimed.</p>
-        </article>
-        <article class="progress-card">
-          <span class="date">Public web app · Field Companion</span><h3>Public web app available</h3>
-          <div class="progress-meter"><strong>Available</strong><span>Browser-based access</span></div>
-          <p>The public browser-based app is available. A stable GitHub release was not detected during the latest metadata refresh; diagnostic builds are not presented as stable releases. This status does not imply the product roadmap is complete.</p>
-          <a href="https://matthewharcourtijc-oss.github.io/rooks-field-companion/" rel="noopener noreferrer">Open public web app</a>
-        </article>
-      </div>
-      <p class="progress-foot">Method: five lifecycle gates — defined scope, working implementation, automated/static verification, target runtime/device acceptance, and release/deployment. Percentages are published only when each gate has supporting evidence. A source checkpoint is not a release; a registered test is not a passed test. Internal programmes are not publicly scored.</p>
-    </div>
-  </section>
-
-  <section class="alt" id="principles">
-    <div class="wrap">
-      <div class="eyebrow">The HARCOM standard</div><h2>Reliability is not optional.</h2>
-      <p class="intro">Our work is guided by a few non-negotiable principles. They matter more than a flashy launch or an inflated progress chart.</p>
-      <div class="principles">
-        <article class="principle"><b>01 · COMMAND</b><h3>Human authority</h3><p>Automation works within explicit permissions. Consequential decisions and releases remain under human control.</p></article>
-        <article class="principle"><b>02 · DEFENCE</b><h3>Security by design</h3><p>Minimise what is collected, what is published, what can connect, and who can access sensitive systems.</p></article>
-        <article class="principle"><b>03 · PROOF</b><h3>Evidence before claims</h3><p>We distinguish source checks, runtime tests, device acceptance and independent security review. They are not interchangeable.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="protection">
-    <div class="wrap">
-      <div class="eyebrow">Privacy · ownership · security</div><h2>The public face. Not the vault.</h2>
-      <p class="intro">This website is a presentation layer. It is not a customer portal, document store, engineering workspace or place to submit confidential information.</p>
-      <div class="boundary">
-        <article><b>PUBLIC ON PURPOSE</b><h3>What we show</h3><p>Approved company descriptions, a limited public portfolio, release links, broad progress summaries and the official brand artwork. Published material can be viewed, copied and archived by others.</p></article>
-        <article><b>PRIVATE BY DEFAULT</b><h3>What we protect</h3><p>Application source, unreleased assets, detailed roadmaps, internal architecture, customer and personal records, credentials, signing keys, recovery material and operational security information.</p></article>
-        <article><b>MINIMISED BY DESIGN</b><h3>What this site does</h3><p>No login, contact form, analytics, advertising, tracking scripts, remote fonts or third-party image embeds. No site JavaScript. No visitor-submitted data is intentionally collected by this page.</p></article>
-      </div>
-      <div class="note"><strong>Important hosting notice:</strong> the website is hosted by GitHub Pages. GitHub states that it logs visitor IP addresses for security purposes. The site owner does not control GitHub’s infrastructure or retention practices. Do not send passwords, payment details, private files or sensitive personal information through this website.</div>
-      <p class="intro">HARCOM names, branding, original text, design and other materials are protected to the extent rights are held by the relevant creator or rights holder. No general open-source licence or permission to reproduce, adapt, redistribute or commercially exploit HARCOM materials is granted here. Third-party materials remain subject to their own rights and terms. Copyright notices establish a rights position; they do not make public files technically uncopyable.</p>
-      <p class="intro">For security concerns, consult the <a href="https://github.com/matthewharcourtijc-oss/harcom-industries/blob/main/SECURITY.md" rel="noopener noreferrer">security reporting policy</a>. Do not post secrets, exploit details or personal data in public issues.</p>
-    </div>
-  </section>
-
-  <section class="alt" id="contact">
-    <div class="wrap">
-      <div class="contact">
-        <div><div class="eyebrow">Built with purpose</div><h2>Make it matter.</h2><p>Explore the public releases. Respect the boundary around private work. If it carries the HARCOM name, it should earn it.</p></div>
-        <a class="btn" href="https://github.com/matthewharcourtijc-oss" rel="noopener noreferrer">HARCOM on GitHub ↗</a>
-      </div>
-    </div>
-  </section>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="HARCOM Industries home"><img src="Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png" alt="HARCOM Industries official Viking emblem and wordmark" width="520" height="520"></a>
+<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="https://github.com/matthewharcourtijc-oss" rel="noopener noreferrer">GitHub</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Independent technology · United Kingdom</div>
+<h1>Built with <em>purpose.</em><br>Human in command.</h1>
+<p>Software, security tools, simulations and practical technology. Built to be useful. Designed to keep people in control.</p>
+<a class="hero-link" href="#projects">Explore the projects ↓</a>
+</div></section>
+<section class="portfolio" id="projects"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">The portfolio</div><h2>Our projects</h2></div><p>Public releases and active development. Private projects are listed without exposing their source or internal details.</p></div>
+<div class="cards">
+<article class="card"><div class="card-top"><span class="type">Field tools</span><span class="status">Live</span></div><h3>Rook’s Field Companion</h3><p>A practical field app for notes, tasks, logs and reference material.</p><a href="https://matthewharcourtijc-oss.github.io/rooks-field-companion/" rel="noopener noreferrer">Open web app</a></article>
+<article class="card"><div class="card-top"><span class="type">Knowledge</span><span class="status">Public development</span></div><h3>HARCOM Cyclopedia</h3><p>A structured reference for preparedness, practical knowledge and learning.</p><a href="https://github.com/matthewharcourtijc-oss/harcom-cyclopedia" rel="noopener noreferrer">View repository</a></article>
+<article class="card"><div class="card-top"><span class="type">Game development</span><span class="status build">In development</span></div><h3>UPLINK: Evolution</h3><p>An original, persistent cyber-strategy simulation set in a fictional digital world.</p></article>
+<article class="card"><div class="card-top"><span class="type">Governance software</span><span class="status private">Private development</span></div><h3>Engineering Control Centre</h3><p>A local-first command and governance hub for projects, approvals and operational oversight.</p></article>
+<article class="card"><div class="card-top"><span class="type">AI engineering</span><span class="status private">Private development</span></div><h3>Rook Core</h3><p>A governed, provider-independent assistant framework with permissions, tools and persistent context.</p></article>
+<article class="card"><div class="card-top"><span class="type">AI evaluation</span><span class="status private">Private development</span></div><h3>Viking AI Council</h3><p>A multi-model review and decision-support system for testing, challenge and independent assessment.</p></article>
+<article class="card"><div class="card-top"><span class="type">Resilience</span><span class="status private">Private development</span></div><h3>HARCOM Vault</h3><p>Recovery, backup and data-integrity tooling designed around dependable restoration.</p></article>
+<article class="card"><div class="card-top"><span class="type">Cyber simulation</span><span class="status build">In development</span></div><h3>Cyber Operations Simulation</h3><p>A separate fictional strategy and learning project exploring investigation and simulated organisations.</p></article>
+<article class="card"><div class="card-top"><span class="type">Hardware research</span><span class="status build">Research / concept</span></div><h3>Rook Smart Glasses</h3><p>Research into a hands-free Rook companion using smart glasses and connected devices.</p></article>
+<article class="card"><div class="card-top"><span class="type">Mobile research</span><span class="status build">Concept</span></div><h3>Mobile Miner</h3><p>A low-cost, Android-first distributed computing concept.</p></article>
+</div></div></section>
 </main>
-<footer>
-  <div class="wrap foot"><strong>HARCOM INDUSTRIES</strong><span>United Kingdom · Human authority · Security by design · Evidence before claims</span><a href="#top">Back to top ↑</a></div>
-</footer>
-</body>
-</html>
+<footer class="bottom"><div class="wrap bottom-inner"><strong>HARCOM INDUSTRIES</strong><span>Human authority · Security by design · Evidence before claims</span><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
