@@ -65,6 +65,11 @@ jobs:
                       if name.lower().startswith("on"):
                           self.inline_handlers.append(name)
                   href = attrs.get("href", "")
+                  parsed_href = urlparse(href)
+                  parts = [part for part in parsed_href.path.split("/") if part]
+                  if parsed_href.netloc.lower() in {"github.com", "www.github.com"} and len(parts) >= 2 and parts[0].lower() == "matthewharcourtijc-oss":
+                      if parts[1].lower() not in {"harcom-industries", "harcom-cyclopedia", "rooks-field-companion"}:
+                          self.forbidden.append("link to a non-allowlisted owner repository")
                   if href.startswith("#") and len(href) > 1:
                       self.fragments.append(href[1:])
                   if href.lower().startswith("javascript:"):

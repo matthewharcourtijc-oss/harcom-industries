@@ -32,6 +32,7 @@ jobs:
           from html.parser import HTMLParser
           from pathlib import Path
           import json
+          from urllib.parse import urlparse
           class Audit(HTMLParser):
               def __init__(self):
                   super().__init__(); self.ids=set(); self.errors=[]; self.scripts=0; self.forms=0
@@ -42,6 +43,12 @@ jobs:
                   if tag=="script": self.scripts+=1
                   if tag=="form": self.forms+=1
                   if tag in {"iframe","frame","object","embed"}: self.errors.append("forbidden element: "+tag)
+                  href=attrs.get("href", "")
+                  parsed=urlparse(href)
+                  parts=[part for part in parsed.path.split("/") if part]
+                  if parsed.netloc.lower() in {"github.com", "www.github.com"} and len(parts)>=2 and parts[0].lower()=="matthewharcourtijc-oss":
+                      if parts[1].lower() not in {"harcom-industries", "harcom-cyclopedia", "rooks-field-companion"}:
+                          self.errors.append("link to a non-allowlisted owner repository")
                   if any(k.lower().startswith("on") for k in attrs): self.errors.append("inline event handler")
           page=Path("index.html").read_text(encoding="utf-8"); audit=Audit(); audit.feed(page)
           data=json.loads(Path("public-portfolio-status.json").read_text(encoding="utf-8"))

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matthewharcourtijc-oss.github.io/harcom-industries/sitemap.xml

@@ -58,16 +58,10 @@ def main():
     field_release = projects["rooks-field-companion"]["latest_release"]
     if field_release and field_release["tag"]:
         tag = escape(field_release["tag"])
-        html = html.replace("Live · v0.9.9", "Live · " + tag)
+        html = html.replace("Live · public web app", "Live · " + tag)
         html = html.replace(
-            "Version 0.9.9 is the current public consumer release.",
-            "Version " + tag + " is the latest published public release.",
-        )
-    else:
-        html = html.replace("Live · v0.9.9", "Public project · no tagged release detected")
-        html = html.replace(
-            "Version 0.9.9 is the current public consumer release.",
-            "No published release was detected during the latest refresh.",
+            "The public browser-based companion is available; no stable GitHub release was detected during the latest refresh.",
+            "Latest stable GitHub release: " + tag + ".",
         )
 
     title = "<h3>HARCOM Cyclopedia</h3>"

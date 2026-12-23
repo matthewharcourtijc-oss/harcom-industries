@@ -8,7 +8,7 @@ This repository contains the deliberately limited, public-facing HARCOM Industri
 
 The site lists approved public products and high-level development programmes. The automatic refresh queries only these explicitly allowlisted public repositories:
 
-- **Rook’s Field Companion** — its latest published release tag is refreshed automatically.
+- **Rook’s Field Companion** — its latest stable GitHub release is refreshed automatically; diagnostic prereleases are excluded.
 - **HARCOM Cyclopedia** — its public repository status is refreshed automatically.
 - **Cyber Operations Simulation** — an original fictional cyber-operations strategy and learning game in development; progress claims remain manually approved.
 - Other programmes are described at a high level only. Private repository content is never queried by the website workflow.
