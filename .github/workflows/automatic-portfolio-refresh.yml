@@ -1,11 +1,7 @@
 name: HARCOM automatic public portfolio refresh
 
 on:
-  push:
-    branches: ['main']
   workflow_dispatch:
-  schedule:
-    - cron: '17 6 * * *'
 
 permissions:
   contents: read
@@ -36,7 +32,7 @@ jobs:
           from urllib.parse import urlparse
           import json
           root = Path(".")
-          expected = {"index.html", "projects.html", "approach.html", "field-companion.html", "cyclopedia.html"}
+          expected = {"index.html", "projects.html", "approach.html", "field-companion.html", "cyclopedia.html", "black-circuit.html"}
           pages = {p.name for p in root.glob("*.html")}
           if pages != expected:
               raise SystemExit("Unexpected public page set: " + repr(sorted(pages)))

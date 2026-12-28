@@ -10,7 +10,7 @@ The site lists approved public products and carefully limited high-level develop
 
 - **Rook’s Field Companion** — its latest stable GitHub release is refreshed automatically; diagnostic prereleases are excluded.
 - **HARCOM Cyclopedia** — its public repository status is refreshed automatically.
-- **Cyber Operations Simulation** — an original fictional cyber-operations strategy and learning game in development; progress claims remain manually approved.
+- **BLACK CIRCUIT** — HARCOM’s flagship original fictional cyber strategy and learning experience in development; progress claims remain manually approved.
 - Other programmes are described at a high level only. Private repository content is never queried by the website workflow.
 
 The refresh runs daily and can also be started manually. It reads public repository metadata and latest release information, validates the generated page, and deploys the static site. It does not infer completion percentages from commits or repository activity.

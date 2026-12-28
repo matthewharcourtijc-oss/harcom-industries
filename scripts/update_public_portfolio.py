@@ -30,9 +30,11 @@ def get_json(url):
 
 def main():
     html = INDEX.read_text(encoding="utf-8")
-    for required in ("Rook’s Field Companion", "HARCOM Cyclopedia"):
-        if required not in html:
-            raise SystemExit(f"Missing expected portfolio card: {required}")
+    # Headings are deliberately split across semantic HTML elements. Validate
+    # the actual local profile links instead of searching raw HTML for text.
+    for required_link in ("field-companion.html", "cyclopedia.html", "black-circuit.html"):
+        if f'href="{required_link}"' not in html:
+            raise SystemExit(f"Missing expected public project link: {required_link}")
 
     projects = {}
     for slug, full_name in ALLOWLIST.items():
