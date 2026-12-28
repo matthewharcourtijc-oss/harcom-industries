@@ -6,14 +6,14 @@ This repository contains the deliberately limited, public-facing HARCOM Industri
 
 ## Public portfolio
 
-The site lists approved public products and carefully limited high-level development programmes. Internal project names and private implementation details are not published. The automatic refresh queries only these explicitly allowlisted public repositories:
+The site lists approved public products and carefully limited high-level development programmes. Internal project names and private implementation details are not published. The controlled refresh workflow queries only these explicitly allowlisted public repositories:
 
-- **Rook’s Field Companion** — its latest stable GitHub release is refreshed automatically; diagnostic prereleases are excluded.
-- **HARCOM Cyclopedia** — its public repository status is refreshed automatically.
+- **Rook’s Field Companion** — its latest stable GitHub release is included in controlled metadata snapshots; diagnostic prereleases are excluded.
+- **HARCOM Cyclopedia** — its public repository status is included in controlled metadata snapshots.
 - **BLACK CIRCUIT** — HARCOM’s flagship original fictional cyber strategy and learning experience in development; progress claims remain manually approved.
 - Other programmes are described at a high level only. Private repository content is never queried by the website workflow.
 
-The refresh workflow is temporarily manual-only; scheduled and push triggers are paused while the corrected release path is held for verification. It reads public repository metadata and latest release information, validates the generated page, and deploys the static site. It does not infer completion percentages from commits or repository activity.
+The controlled refresh workflow is manual-only while the GitHub Actions allowance is protected. It reads only the two allowlisted public repositories and creates a machine-readable status snapshot; it does not infer completion percentages or claim that repository activity proves product completion. The publication workflow stages an explicit allowlist of website files rather than uploading the repository root. Scheduled runs remain disabled until Actions capacity is restored and explicitly re-authorised.
 
 ## Public-data rule
 
@@ -34,10 +34,10 @@ Private product repositories and working files must remain in access-controlled 
 - Only the official HARCOM logo is loaded as a local image. Shared styling is served from the site's own assets.
 - A restrictive Content Security Policy blocks scripts, page-initiated network connections, external frames, media, forms and external resource loading. The meta policy does not provide an HTTP-header-level frame-ancestors control.
 - No visitor-submitted data is intentionally collected by this page. GitHub states that GitHub Pages logs visitor IP addresses for security purposes; this is controlled by the hosting provider.
-- Security policy: [SECURITY.md](SECURITY.md).
-- Rights notice: [COPYRIGHT-NOTICE.md](COPYRIGHT-NOTICE.md).
+- Security policy: [security-policy.html](security-policy.html).
+- Rights notice: [copyright.html](copyright.html).
 
-The browser policy is defence in depth, not a guarantee against every attack. GitHub Pages controls response headers and hosting infrastructure; a meta-delivered CSP cannot provide every header-level protection.
+The public site contains eight approved HTML pages. The policy pages are standalone static HTML so they work consistently in both branch-based and artifact-based GitHub Pages deployments. The browser policy is defence in depth, not a guarantee against every attack. GitHub Pages controls response headers and hosting infrastructure; a meta-delivered CSP cannot provide every header-level protection.
 
 ## Ownership and licences
 

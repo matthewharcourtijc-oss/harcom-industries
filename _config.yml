@@ -1,0 +1,18 @@
+title: HARCOM Industries
+description: Independent technology. Built with purpose. Human in command.
+url: https://matthewharcourtijc-oss.github.io
+baseurl: /harcom-industries
+exclude:
+  - .github
+  - scripts
+  - tests
+  - README.md
+  - SECURITY.md
+  - COPYRIGHT-NOTICE.md
+  - BRAND-STANDARD.md
+  - public-portfolio-status.json
+  - _site
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

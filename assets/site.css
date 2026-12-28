@@ -1,5 +1,5 @@
 @charset "UTF-8";
-:root{color-scheme:dark;--black:#080a0b;--graphite:#111619;--steel:#263137;--line:#344148;--white:#f2f4f3;--muted:#aab5b8;--quiet:#718087;--orange:#ff7518;--ice:#bceafa;--width:1160px}
+:root{color-scheme:dark;--black:#080a0b;--graphite:#111619;--steel:#263137;--line:#344148;--white:#f2f4f3;--muted:#aab5b8;--quiet:#87949a;--orange:#ff7518;--ice:#bceafa;--width:1160px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--black);color:var(--white);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -103,7 +103,7 @@ img{display:block;max-width:100%;height:auto}
  .head-inner{min-height:0;padding:12px 0 15px;align-items:flex-start;flex-direction:column;gap:8px}
  .brand img{width:88px;height:74px}
  .nav{justify-content:flex-start;gap:2px}
- .nav a{padding:8px 9px;font-size:.64rem}
+ .nav a{display:inline-flex;align-items:center;min-height:44px;padding:10px 10px;font-size:.68rem}
  .hero{padding-top:54px}
  .hero-grid{grid-template-columns:1fr;gap:30px}
  .hero-emblem{justify-self:start;width:min(78%,310px)}
@@ -207,3 +207,11 @@ img{display:block;max-width:100%;height:auto}
  .bc-pillars h3{margin-top:10px}
  .bc-release div{grid-template-columns:1fr;gap:4px}
 }
+/* Public policy pages */
+.policy-copy{max-width:860px;color:var(--muted)}
+.policy-copy h2{margin:34px 0 10px;color:var(--white);font-size:1.25rem;letter-spacing:-.025em;text-transform:uppercase}
+.policy-copy h2:first-child{margin-top:0}
+.policy-copy p,.policy-copy li{font-size:.96rem;line-height:1.75}
+.policy-copy ul,.policy-copy ol{padding-left:1.35rem}
+.policy-copy li{padding:0 0 9px 5px}
+.policy-copy strong{color:var(--white)}
