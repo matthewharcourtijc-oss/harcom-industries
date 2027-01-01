@@ -294,3 +294,21 @@ img{display:block;max-width:100%;height:auto}
 .policy-copy ul{padding-left:1.35rem}
 .service-policy-links{margin-top:12px;font-size:.9rem}
 @media(max-width:640px){.policy-hero{padding-block:48px 32px}.policy-body{padding-block:32px 60px}}
+
+/* Customer journey and service FAQ */
+.service-journey{padding:clamp(58px,7vw,88px) 0;background:#0d1215;border-block:1px solid var(--line)}
+.journey-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:34px 0 0;padding:0;list-style:none;border:1px solid var(--line)}
+.journey-steps li{min-width:0;padding:21px 17px;border-right:1px solid var(--line)}
+.journey-steps li:last-child{border-right:0}
+.journey-steps li>span{display:block;color:var(--orange);font-size:.72rem;font-weight:950;letter-spacing:.14em}
+.journey-steps h3{margin:24px 0 9px;font-size:.94rem;line-height:1.2;text-transform:uppercase}
+.journey-steps p{margin:0;color:var(--muted);font-size:.79rem;line-height:1.65}
+.journey-note{margin-top:20px;padding:17px 20px;border-left:2px solid var(--orange);background:#11181c;color:var(--muted);font-size:.86rem;line-height:1.65}
+.journey-note strong{color:var(--white)}
+.service-faq{background:var(--graphite)}
+.service-faq .faq{max-width:900px}
+.service-faq .faq summary{font-size:.95rem}
+.service-faq .faq p{max-width:760px}
+.service-faq .faq a{color:var(--ice)}
+@media(max-width:900px){.journey-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-steps li{border-bottom:1px solid var(--line)}.journey-steps li:nth-child(2n){border-right:0}.journey-steps li:last-child{grid-column:1/-1;border-bottom:0}}
+@media(max-width:560px){.journey-steps{grid-template-columns:1fr}.journey-steps li,.journey-steps li:nth-child(2n){padding:17px 18px;border-right:0;border-bottom:1px solid var(--line)}.journey-steps li:last-child{grid-column:auto;border-bottom:0}.journey-steps h3{margin:10px 0 6px}}
