@@ -215,3 +215,22 @@ img{display:block;max-width:100%;height:auto}
 .policy-copy ul,.policy-copy ol{padding-left:1.35rem}
 .policy-copy li{padding:0 0 9px 5px}
 .policy-copy strong{color:var(--white)}
+
+/* Fixed-price Website Clarity Check service disclosure */
+.service-offer{padding:clamp(58px,8vw,100px) 0;background:#101619;border-bottom:1px solid var(--line)}
+.service-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:58px;align-items:start}
+.service-heading h2{margin:14px 0 22px;font-size:clamp(2.8rem,6vw,5.4rem);line-height:.9;letter-spacing:-.08em;text-transform:uppercase}
+.service-heading h2 span{color:var(--orange)}
+.service-price{margin:24px 0;color:var(--orange);font-size:2.5rem;font-weight:900;letter-spacing:-.06em}
+.service-price small{display:block;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.service-detail{max-width:720px;color:var(--muted)}
+.service-detail p{margin:0 0 15px}
+.service-detail .service-lead{color:var(--white);font-size:1.2rem;line-height:1.45}
+.service-detail ul{padding-left:1.25rem}
+.service-detail li{padding:0 0 9px 5px}
+.service-boundary{margin:25px 0;padding:18px 20px;border-left:2px solid var(--orange);background:#0b0f11}
+.service-boundary strong,.service-process strong{color:var(--white)}
+.service-boundary p{margin:7px 0 0;font-size:.88rem}
+.service-price-note{font-size:.82rem}
+.service-status{margin-top:24px!important;padding:13px 16px;border:1px solid var(--steel);color:var(--white);font-size:.82rem;font-weight:750}
+@media(max-width:760px){.service-grid{grid-template-columns:1fr;gap:24px}.service-heading h2{font-size:clamp(3rem,13vw,4.5rem)}}
