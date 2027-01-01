@@ -37,7 +37,7 @@ Private product repositories and working files must remain in access-controlled 
 - Security policy: [security-policy.html](security-policy.html).
 - Rights notice: [copyright.html](copyright.html).
 
-The public site contains eight approved HTML pages. The policy pages are standalone static HTML so they work consistently in both branch-based and artifact-based GitHub Pages deployments. The browser policy is defence in depth, not a guarantee against every attack. GitHub Pages controls response headers and hosting infrastructure; a meta-delivered CSP cannot provide every header-level protection.
+The public site contains thirteen approved, indexable HTML pages plus a branded 404 page. The 404 page is included in the publication artifact but deliberately excluded from the sitemap and marked noindex. The policy pages are standalone static HTML so they work consistently in both branch-based and artifact-based GitHub Pages deployments. The browser policy is defence in depth, not a guarantee against every attack. GitHub Pages controls response headers and hosting infrastructure; a meta-delivered CSP cannot provide every header-level protection.
 
 ## Ownership and licences
 
@@ -54,4 +54,4 @@ No general open-source licence is granted for HARCOM original material in this r
 
 **Operating standard:** Human authority. Minimum exposure. Reliability first. Evidence before claims.
 
-© 2026 HARCOM Industries. All rights reserved, subject to the rights and qualifications described in the copyright notice.
+© 2027 HARCOM Industries. All rights reserved, subject to the rights and qualifications described in the copyright notice.

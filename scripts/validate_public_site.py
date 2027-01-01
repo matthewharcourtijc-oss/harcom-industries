@@ -9,8 +9,10 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://matthewharcourtijc-oss.github.io/harcom-industries/"
-PAGES = ("index.html", "projects.html", "approach.html", "field-companion.html",
-         "cyclopedia.html", "black-circuit.html", "security-policy.html", "copyright.html")
+PAGES = ("index.html", "services.html", "contact.html", "privacy-policy.html", "terms.html",
+         "refunds.html", "security-policy.html", "projects.html", "approach.html",
+         "field-companion.html", "cyclopedia.html", "black-circuit.html", "copyright.html")
+ERROR_PAGE = "404.html"
 CSP = ("default-src 'none'", "img-src 'self'", "style-src 'self'", "script-src 'none'",
        "connect-src 'none'", "object-src 'none'", "base-uri 'none'",
        "form-action 'none'", "frame-src 'none'")
@@ -99,13 +101,21 @@ def validate(root=ROOT):
     root = root.resolve()
     errors, audits, ids_by_page = [], {}, {}
     actual = {p.name for p in root.glob("*.html")}
-    if actual != set(PAGES):
-        errors.append("HTML page set mismatch: expected " + repr(sorted(PAGES)) + "; found " + repr(sorted(actual)))
-    for name in PAGES:
+    expected_pages = set(PAGES) | {ERROR_PAGE}
+    if actual != expected_pages:
+        errors.append("HTML page set mismatch: expected " + repr(sorted(expected_pages)) + "; found " + repr(sorted(actual)))
+    for name in PAGES + (ERROR_PAGE,):
         page = root / name
         if not page.is_file():
             errors.append("missing page: " + name); continue
         source = page.read_text(encoding="utf-8")
+        for tag in ("html", "head", "body", "main", "header", "footer"):
+            if len(re.findall(r"<" + tag + r"\b", source, re.I)) != 1:
+                errors.append(name + ": expected exactly one opening " + tag + " element")
+            if len(re.findall(r"</" + tag + r">", source, re.I)) != 1:
+                errors.append(name + ": expected exactly one closing " + tag + " element")
+        if re.search(r"</html>\s*\S", source, re.I):
+            errors.append(name + ": content found after closing html element")
         audit = PageAudit(root, page)
         try: audit.feed(source); audit.close()
         except Exception as exc:
@@ -116,6 +126,9 @@ def validate(root=ROOT):
         if not "".join(audit.title).strip(): errors.append(name + ": missing title")
         if not "".join(audit.h1).strip(): errors.append(name + ": missing h1")
         if not audit.description: errors.append(name + ": missing meta description")
+        if 'href="favicon.svg"' not in source: errors.append(name + ": missing local SVG favicon")
+        if name == ERROR_PAGE and not re.search(r"<meta\s+name=['\"]robots['\"]\s+content=['\"]noindex,follow['\"]", source, re.I):
+            errors.append(name + ": custom 404 must be marked noindex,follow")
         expected_canonical = BASE_URL if name == "index.html" else BASE_URL + name
         if audit.canonical != expected_canonical: errors.append(name + ": canonical URL mismatch")
         for directive in CSP:
@@ -136,7 +149,7 @@ def validate(root=ROOT):
         content = css.read_text(encoding="utf-8").lower()
         if "url(" in content or "@import" in content or "http://" in content or "https://" in content:
             errors.append("CSS contains remote resources or URL imports")
-    for name in ("robots.txt", "sitemap.xml", "SECURITY.md", "COPYRIGHT-NOTICE.md", "BRAND-STANDARD.md"):
+    for name in ("robots.txt", "sitemap.xml", "favicon.svg", "SECURITY.md", "COPYRIGHT-NOTICE.md", "BRAND-STANDARD.md"):
         if not (root / name).is_file(): errors.append("missing required policy/source file: " + name)
     robots = root / "robots.txt"
     if robots.is_file() and "Sitemap: " + BASE_URL + "sitemap.xml" not in robots.read_text(encoding="utf-8"):
@@ -149,7 +162,7 @@ def validate(root=ROOT):
             expected = {BASE_URL + ("" if name == "index.html" else name) for name in PAGES}
             if found != expected: errors.append("sitemap URL set mismatch")
         except ET.ParseError as exc: errors.append("invalid sitemap XML: " + str(exc))
-    for name in ("README.md", "SECURITY.md", "COPYRIGHT-NOTICE.md", "BRAND-STANDARD.md") + PAGES:
+    for name in ("README.md", "SECURITY.md", "COPYRIGHT-NOTICE.md", "BRAND-STANDARD.md") + PAGES + (ERROR_PAGE,):
         path = root / name
         if path.is_file():
             text = path.read_text(encoding="utf-8")
@@ -164,11 +177,11 @@ def validate(root=ROOT):
         except (ValueError, AttributeError) as exc: errors.append("invalid public metadata JSON: " + str(exc))
     if errors: return errors
     return [
-        "PASS: all 8 public HTML pages have titles, headings, metadata and restrictive CSP",
+        "PASS: all 13 public pages and the custom 404 have titles, headings, metadata and restrictive CSP",
         "PASS: unique IDs, local links, fragments, image alt text and local assets",
         "PASS: no scripts, forms, frames, embeds, inline handlers or remote subresources",
         "PASS: repository links stay within the approved public allowlist",
-        "PASS: sitemap and robots.txt match all 8 canonical public pages",
+        "PASS: sitemap and robots.txt match the 13 canonical public pages; 404 is excluded",
         "PASS: legacy/private project names and common credential patterns absent",
     ]
 

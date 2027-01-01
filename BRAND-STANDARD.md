@@ -2,7 +2,7 @@
 
 **Owner / rights holder:** Relevant human creator or lawful rights holder, as applicable.  
 **Brand:** HARCOM Industries.  
-**Copyright:** © 2026, to the extent rights are held by the relevant rights holder.
+**Copyright:** © 2027, to the extent rights are held by the relevant rights holder.
 
 ## Official identity
 
@@ -31,4 +31,4 @@ The artwork includes the black Viking-head silhouette, HARCOM orange beard and e
 
 This file describes only the public brand treatment. It must not contain internal product names, unreleased concepts, private architecture, source references, security controls, customer details or operational plans.
 
-© 2026 HARCOM Industries. All rights reserved, subject to the rights and qualifications in COPYRIGHT-NOTICE.md.
+© 2027 HARCOM Industries. All rights reserved, subject to the rights and qualifications in COPYRIGHT-NOTICE.md.

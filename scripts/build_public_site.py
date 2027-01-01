@@ -2,9 +2,9 @@
 """Stage only approved website files for a deterministic Pages artifact."""
 from pathlib import Path
 import shutil
-from validate_public_site import ROOT, PAGES, validate
+from validate_public_site import ROOT, PAGES, ERROR_PAGE, validate
 
-ASSETS = ("assets/site.css", "Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png", "robots.txt", "sitemap.xml")
+ASSETS = ("assets/site.css", "favicon.svg", "Meta_AI_harcom_industries_spiced_cutout_20261026_191056.png", "robots.txt", "sitemap.xml")
 
 
 def main():
@@ -15,7 +15,7 @@ def main():
     output = ROOT / "_site"
     if output.exists(): shutil.rmtree(output)
     output.mkdir(parents=True)
-    for name in PAGES + ASSETS:
+    for name in PAGES + (ERROR_PAGE,) + ASSETS:
         source = ROOT / name
         if not source.is_file(): raise SystemExit("Missing approved publication file: " + name)
         destination = output / name

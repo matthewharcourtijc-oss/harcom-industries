@@ -312,3 +312,14 @@ img{display:block;max-width:100%;height:auto}
 .service-faq .faq a{color:var(--ice)}
 @media(max-width:900px){.journey-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-steps li{border-bottom:1px solid var(--line)}.journey-steps li:nth-child(2n){border-right:0}.journey-steps li:last-child{grid-column:1/-1;border-bottom:0}}
 @media(max-width:560px){.journey-steps{grid-template-columns:1fr}.journey-steps li,.journey-steps li:nth-child(2n){padding:17px 18px;border-right:0;border-bottom:1px solid var(--line)}.journey-steps li:last-child{grid-column:auto;border-bottom:0}.journey-steps h3{margin:10px 0 6px}}
+
+/* Refinement release: comfortable touch targets and predictable focus/anchor behaviour. */
+:target{scroll-margin-top:1.5rem}
+.nav a{display:inline-flex;min-height:44px;align-items:center}
+.foot-links a{display:inline-flex;min-height:44px;align-items:center;padding:8px 0}
+.work-index-link,.work-visit{min-height:44px;align-items:center;padding:8px 0 7px}
+.closing-link{display:inline-flex;min-height:44px;align-items:center;justify-content:center}
+@media(max-width:760px){
+ .foot-links{gap:4px 18px}
+ .foot-links a{padding:9px 0}
+}

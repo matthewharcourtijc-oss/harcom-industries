@@ -1,6 +1,6 @@
 # HARCOM Industries — rights and permitted use
 
-**© 2026 HARCOM Industries. All rights reserved, to the extent held by the relevant rights holder.**
+**© 2027 HARCOM Industries. All rights reserved, to the extent held by the relevant rights holder.**
 
 HARCOM is a brand and body of work. Rights in original text, website design, graphics, branding, software and other material belong to the relevant human creator or lawful rights holder, or to HARCOM where those rights have been validly assigned or licensed. This notice does not claim rights in third-party material, public-domain material, or content whose terms grant others rights.
 
