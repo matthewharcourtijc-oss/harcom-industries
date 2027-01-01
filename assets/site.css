@@ -281,3 +281,16 @@ img{display:block;max-width:100%;height:auto}
  .service-deliverables{grid-template-columns:1fr}
  .service-deliverables>div{padding:12px 0}
 }
+
+/* Customer information pages */
+.policy-hero{padding-block:72px 52px}
+.policy-hero h1{max-width:900px;font-size:clamp(2.6rem,7vw,5.5rem);line-height:.98;letter-spacing:-.045em}
+.policy-body{padding:48px 0 88px;background:var(--graphite)}
+.policy-copy{max-width:820px;margin-inline:auto;color:var(--muted)}
+.policy-copy h2{margin:2.2em 0 .55em;color:var(--white);font-size:1.35rem;line-height:1.2}
+.policy-copy p,.policy-copy li{max-width:76ch}
+.policy-copy strong{color:var(--white)}
+.policy-copy a,.service-policy-links a{color:var(--ice);text-underline-offset:4px}
+.policy-copy ul{padding-left:1.35rem}
+.service-policy-links{margin-top:12px;font-size:.9rem}
+@media(max-width:640px){.policy-hero{padding-block:48px 32px}.policy-body{padding-block:32px 60px}}
