@@ -110,11 +110,11 @@ def validate(root=ROOT):
             errors.append("missing page: " + name); continue
         source = page.read_text(encoding="utf-8")
         for tag in ("html", "head", "body", "main", "header", "footer"):
-            if len(re.findall(r"<" + tag + r"\\b", source, re.I)) != 1:
+            if len(re.findall(r"<" + tag + r"\b", source, re.I)) != 1:
                 errors.append(name + ": expected exactly one opening " + tag + " element")
             if len(re.findall(r"</" + tag + r">", source, re.I)) != 1:
                 errors.append(name + ": expected exactly one closing " + tag + " element")
-        if re.search(r"</html>\\s*\\S", source, re.I):
+        if re.search(r"</html>\s*\S", source, re.I):
             errors.append(name + ": content found after closing html element")
         audit = PageAudit(root, page)
         try: audit.feed(source); audit.close()
