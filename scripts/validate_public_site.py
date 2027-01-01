@@ -120,7 +120,7 @@ def validate(root=ROOT):
         if not "".join(audit.h1).strip(): errors.append(name + ": missing h1")
         if not audit.description: errors.append(name + ": missing meta description")
         if 'href="favicon.svg"' not in source: errors.append(name + ": missing local SVG favicon")
-        if name == ERROR_PAGE and not re.search(r'<meta\s+name=["\\']robots["\\']\s+content=["\\']noindex,follow["\\']', source, re.I):
+        if name == ERROR_PAGE and not re.search(r"<meta\s+name=['\"]robots['\"]\s+content=['\"]noindex,follow['\"]", source, re.I):
             errors.append(name + ": custom 404 must be marked noindex,follow")
         expected_canonical = BASE_URL if name == "index.html" else BASE_URL + name
         if audit.canonical != expected_canonical: errors.append(name + ": canonical URL mismatch")
